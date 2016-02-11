@@ -1,7 +1,8 @@
 # Alternative install methods
 
-Canonical deployment method is [in documentation](http://shout-irc.com/docs/getting_started/install.html) but there are other platform-specific ways, some of theme are easier to use than regular install.
+Canonical deployment method is [in the documentation](https://thelounge.github.io/docs/getting_started/install.html) but there are other platform-specific ways, some of them are easier to use than regular install, depending on your platform:
 
-- Unofficial [YunoHost app](https://github.com/Kloadut/shout_ynh)
-- [OpenShift PaaS recipe](https://github.com/Kornagan/openshift-shoutirc)
-- [Ansible role using Supervisor to keep Shout running](https://github.com/astorije/ansible-role-shout)
+- Unofficial [YunoHost app](https://github.com/Kloadut/shout_ynh) ***Needs transfer from Shout to The Lounge (see [open issue](https://github.com/Kloadut/shout_ynh/issues/4))***
+- [OpenShift PaaS recipe](https://github.com/Kornagan/openshift-shoutirc) ***Needs transfer from Shout to The Lounge***
+- [Ansible role using Supervisor to keep Shout running](https://github.com/astorije/ansible-role-shout) ***Needs transfer from Shout to The Lounge (see [open issue](https://github.com/astorije/ansible-role-shout/issues/11))***
+- [Bytesized Hosting](https://bytesized-hosting.com/) as an app for Shout. ***Make a request to switch to The Lounge***
