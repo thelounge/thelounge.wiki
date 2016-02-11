@@ -1,4 +1,3 @@
-# Shout wiki
 ## Installation
 * [[Alternative install methods]]
 
