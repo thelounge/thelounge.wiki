@@ -2,8 +2,8 @@
 
 ## The pitch
 
-Shout's features will be split into packages, that can evolve, be managed and maintained independently.
-Shout will come with a set of pre-selected packages that can be disabled and can be extended with other official or third-party packages.
+The Lounge's features will be split into packages, that can evolve, be managed and maintained independently.
+The Lounge will come with a set of pre-selected packages that can be disabled and can be extended with other official or third-party packages.
 
 ### Advantages
 
@@ -12,12 +12,12 @@ Shout will come with a set of pre-selected packages that can be disabled and can
 - Ability to enable/disable features
 - For official packages, ability to split responsibility across maintainers
 
-A bare Shout (without any packages) must be able to run essential IRC features. It can be used for testing (packages are run alone on this bare instance in a staging or CI environment) or for troubleshooting purposes.
-One can also test a package behavior with other specific packages by running a bare Shout with selected packages.
+A bare instance of The Lounge (without any packages) must be able to run essential IRC features. It can be used for testing (packages are run alone on this bare instance in a staging or CI environment) or for troubleshooting purposes.
+One can also test a package behavior with other specific packages by running a bare instance of The Lounge with selected packages.
 
 ## API
 
-Packages will want to interact with Shout through the following parts of Shout:
+Packages will want to interact with The Lounge through the following parts of The Lounge:
 
 - Hook any message type from IRC
   - Read the entire message (all initial ones and any future ones), and replace parts of it
