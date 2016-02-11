@@ -1,4 +1,4 @@
-## Server packages vs. client packages vs. mixed packages
+## Server packages vs. client packages vs. mixed packages
 
 - How?
 - All installed by administrators
