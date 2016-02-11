@@ -1,5 +1,3 @@
-# Alternative install methods
-
 Canonical deployment method is [in the documentation](https://thelounge.github.io/docs/getting_started/install.html) but there are other platform-specific ways, some of them are easier to use than regular install, depending on your platform:
 
 - Unofficial [YunoHost app](https://github.com/Kloadut/shout_ynh) ***Needs transfer from Shout to The Lounge (see [open issue](https://github.com/Kloadut/shout_ynh/issues/4))***
