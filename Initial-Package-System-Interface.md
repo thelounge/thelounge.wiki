@@ -9,18 +9,18 @@
 
 Should be as simple as installing the package.
 
-For a global installation of shout, this should be:
+For a global installation of `lounge`, this should be:
 
 ```sh
-npm install -g shout-package-emoji
+npm install -g lounge-package-emoji
 ```
 
 *Actually, globally-installed packages cannot be required without some sort of rain dance (several dances available according to Google/Stack Overflow)*
 
-For a local installation of shout (download the repository and run from there) this could be
+For a local installation of `lounge` (download the repository and run from there) this could be
 
 ```sh
-npm install shout-package-emoji
+npm install lounge-package-emoji
 ```
 
 ## Configuration of packages
@@ -28,7 +28,7 @@ npm install shout-package-emoji
 ~~This should be as simple as adding a package npm name into an array in the config setting. For example:~~
 
 ```js
-packages: ["shout-package-emoji"]
+packages: ["lounge-package-emoji"]
 ```
 
 This should be automatically picked up based on the list of installed packages.
@@ -39,15 +39,15 @@ Useful things for this:
 - `npm list --depth 0 --parseable` returns absolute paths to installed npm packages (without their dependencies).
 - `npm list --depth 0 --json` returns a JSON of all the installed npm packages, including their version number (without their dependencies). To get a list of names, loop through all the keys contained in the `dependencies` property (`var names = Object.keys(list.dependencies)`).
 - To get this list programmatically, we can either invoke the CLI (`require('child_process').exec('npm ls --json', ...)` or use the programmatic API (`require('npm').commands.ls(args, [silent,] callback`) (see [this Stack Overflow thread](https://stackoverflow.com/questions/13981938/print-a-list-of-all-installed-node-js-modules)). While the second solution looks much nicer, I couldn't find official documentation about the programmatic API (weirdly, they took down [the API docs](https://docs.npmjs.com/api/install), and I don't know why!), and `npm` must be installed (with `npm install npm` or as part of the dependencies) to be available in a `require` statement.
-- `names.map((package) => { return require(package + '/package.json').keywords; });` returns the list of keywords for all available packages. This is how we can select npm packages that are actual Shout packages and that we should `require`.
+- `names.map((package) => { return require(package + '/package.json').keywords; });` returns the list of keywords for all available packages. This is how we can select npm packages that are actual Lounge packages and that we should `require`.
 
 ## Technology
 
-I suggest that we have packages being modules and we use browserify to require into shout.js. I had initially thought about using ES6 modules and rollup, but you can't do this with ES6 modules:
+I suggest that we have packages being modules and we use browserify to require into lounge.js. I had initially thought about using ES6 modules and rollup, but you can't do this with ES6 modules:
 
 ```js
 var packages = [];
-var modules = ["shout-module-emoji", "shout-module-channel-linker"];
+var modules = ["lounge-module-emoji", "lounge-module-channel-linker"];
 for (let i = 0; i < modules.length; i++) {
 	import test from modules[i];
 	packages.add(test);
@@ -84,7 +84,7 @@ First interface shall be small, with just 1 feature. We can add more in the futu
 ```js
 exports =  {
 	/**
-	 * Run when shout receives a message from the server, and before the message
+	 * Run when the client receives a message from the server, and before the message
 	 * is shown in the chat.
 	 *
 	 * This function is useful for changing what the message contains
