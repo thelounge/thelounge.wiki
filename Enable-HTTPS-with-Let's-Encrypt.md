@@ -1,5 +1,3 @@
-## HTTPS support with Let's Encrypt (recommended)
-
 To enable HTTPS in the easiest way, use [Let's Encrypt](https://letsencrypt.org/).
 
 ```
