@@ -4,3 +4,4 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
 - [OpenShift PaaS recipe](https://github.com/Kornagan/openshift-shoutirc) ***Needs transfer from Shout to The Lounge***
 - [Ansible role using Supervisor to keep Shout running](https://github.com/astorije/ansible-role-shout) ***Needs transfer from Shout to The Lounge (see [open issue](https://github.com/astorije/ansible-role-shout/issues/11))***
 - [Bytesized Hosting](https://bytesized-hosting.com/) as an app for Shout. ***Make a request to switch to The Lounge***
+- [The Lounge on Docker Hub](https://hub.docker.com/r/w7pea/docker-lounge/) `docker pull W7PEA/docker-lounge` 
