@@ -2,10 +2,11 @@ Welcome to the maintainers' corner of The Lounge.<br>
 This page provides our contributors with a broad overview of how we operate, and our project maintainers with a ground set of rules and recommendations to follow.
 
 1. [Maintainers and responsibilities](#maintainers-and-responsibilities)
-2. [Review process](#review-process)
-3. [Labels](#labels)
-4. [Release The Lounge](#release-the-lounge)
-5. [Protected Branches](#protected-branches)
+1. [Review process](#review-process)
+1. [Test a PR locally](#test-a-pr-locally)
+1. [Labels](#labels)
+1. [Release The Lounge](#release-the-lounge)
+1. [Protected Branches](#protected-branches)
 
 ## Maintainers and responsibilities
 
@@ -48,7 +49,22 @@ There are a few exceptions that can lead a project maintainer to merge a PR as-i
 
 Project maintainers may also give a :-1: if they have very strong concerns about a PR. Note that a :-1:s are a very drastic measure and thus should be used very sparingly and provided with a thorough explanation and details, either on the PR and/or the IRC channel.
 
-### Labels
+## Test a PR locally
+
+Assuming you do not have something already running on port 9000, it's as easy as running the following:
+
+```sh
+git fetch origin pull/ID/head # Replace ID with the actual PR ID
+git checkout FETCH_HEAD
+npm install && npm test
+npm start
+```
+
+Do not forget to switch back to the `master` branch afterwards.
+
+More details on the [GitHub Help](https://help.github.com/articles/checking-out-pull-requests-locally/).
+
+## Labels
 
 When someone opens an [issue](https://github.com/thelounge/lounge/issues) or send us
 a [PR](https://github.com/thelounge/lounge/pulls), it should be given the right set of labels.
