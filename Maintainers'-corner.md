@@ -1,6 +1,12 @@
 Welcome to the maintainers' corner of The Lounge.<br>
 This page provides our contributors with a broad overview of how we operate, and our project maintainers with a ground set of rules and recommendations to follow.
 
+1. [Maintainers and responsibilities](#maintainers-and-responsibilities)
+2. [Review process](#review-process)
+3. [Labels](#labels)
+4. [Release The Lounge](#release-the-lounge)
+5. [Protected Branches](#protected-branches)
+
 ## Maintainers and responsibilities
 
 The primary duty of a project maintainer is to review opened PRs ([process detailed below](#review-process)), and assess open issues by providing content and/or approval/refusal to an issue author, assessing duplicates or invalid issues, ...
