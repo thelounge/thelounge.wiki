@@ -13,8 +13,10 @@ The primary duty of a project maintainer is to review opened PRs ([process detai
 
 People listed below are the project maintainers of The Lounge, along with a few areas of the project that they responsible for. They should not limit their reviews to these areas only, but should be pinged whenever another reviewer acts on a ticket related to them.
 
-- **[@astorije](https://github.com/astorije)**: User experience, (future) package system, overall overview of the entire project
-- **[@JocelynDelalande](https://github.com/JocelynDelalande)**: Documentation, privacy, security
+- **[@astorije](https://github.com/astorije)**: UX, (future) package system, overall overview of the entire project
+- **[@JocelynDelalande](https://github.com/JocelynDelalande)** (`JocelynD` on the IRC channel): Documentation, privacy, security
+- **[@wizardfrag](https://github.com/wizardfrag)** (`CornishPasty` on the IRC channel): IRC core, UX
+- **[@xPaw](https://github.com/xPaw)**: IRC core
 - **[@YaManicKill](https://github.com/YaManicKill)**: (future) package system, overall overview of the entire project
 
 Maintainers should also keep an eye on Shout's [commit history](https://github.com/erming/shout/commits/master) and [recently closed PRs](https://github.com/erming/shout/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc), and open PRs with cherry-picked changes when necessary.
