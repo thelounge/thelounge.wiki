@@ -40,6 +40,34 @@ There are a few exceptions that can lead a project maintainer to merge a PR as-i
 
 Project maintainers may also give a :-1: if they have very strong concerns about a PR. Note that a :-1:s are a very drastic measure and thus should be used very sparingly and provided with a thorough explanation and details, either on the PR and/or the IRC channel.
 
+### Labels
+
+When someone opens an [issue](https://github.com/thelounge/lounge/issues) or send us
+a [PR](https://github.com/thelounge/lounge/pulls), it should be given the right set of labels.
+
+Most of them will either be given `bug` or `enhancement` and, later, `second review needed`, but here are more details about all of them:
+
+- `bug`: Issues that report and PRs that solve any defects that cause
+  unexpected behaviors.
+- `documentation`: Tickets that mention a lack of documentation, suggest their
+  improvement, or PRs that address these.
+- `duplicate`: Tickets already solved in the past or already open. Such
+  tickets should always link to the previous one on the subject.
+- `enhancement`: Tickets that describe a desired feature or PRs that add them
+  to the project.
+- `help wanted`: Tickets that we would like the community to help us with, by
+  either answering questions or send us PRs.
+- `invalid`: Issues that appear to not be a bug with the project itself.
+- `priority`: Tickets that the core team deemed critical and PRs that the core
+  team should look at before others.
+- `question`: Tickets that are actually support cases.
+- `second review needed`: A first reviewer gave his :+1: but now expects a
+  second reviewer to step in before this PR can be merged.
+- `security`: Tickets that describe a security concern or PRs that must be
+  reviewed with extra care regarding security.
+- `wontfix`: Tickets that, after discussion and explanation, will not be fixed
+  or implemented.
+
 ## Release The Lounge
 
 1. Update the [change log](https://github.com/thelounge/lounge/CHANGELOG.md) using the template provided in its comments.
