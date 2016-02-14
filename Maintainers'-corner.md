@@ -1,3 +1,15 @@
+## Maintainers and responsibilities
+
+The primary duty of a project maintainer is to review opened PRs ([process detailed below](#review-process)), and assess open issues by providing content and/or approval/refusal to an issue author, assessing duplicates or invalid issues, ...
+
+People listed below are the project maintainers of The Lounge, along with a few areas of the project that they responsible for. They should not limit their reviews to these areas only, but should be pinged whenever another reviewer acts on a ticket related to them.
+
+- **[@astorije](https://github.com/astorije)**: User experience, (future) package system, overall overview of the entire project
+- **[@JocelynDelalande](https://github.com/JocelynDelalande)**: Documentation, privacy, security
+- **[@YaManicKill](https://github.com/YaManicKill)**: (future) package system, overall overview of the entire project
+
+Maintainers should also keep an eye on Shout's [commit history](https://github.com/erming/shout/commits/master) and [recently closed PRs](https://github.com/erming/shout/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc), and open PRs with cherry-picked changes when necessary.
+
 ## Review process
 
 Each PR must be reviewed and approved by 2 project maintainers minimum. Approving a PR means giving a :+1: in a comment.
@@ -16,7 +28,7 @@ For this process to work, there must be sufficient reviewers regularly stopping 
 
 When the change is non-trivial, and in addition to the two reviews, the reviewers should leave extra few days before merging, to make sure other project maintainers can step in if they have concerns.
 
-If the PR comes from a project maintainer **and** is only made of a minor change, only one extra :+1: from another reviewer is required. If the change is more involved, the 2-:+1: policy applies.
+If the PR comes from a project maintainer **and** is only made of a minor change, only one extra :+1: from another reviewer is required. If the change is more involved, the 2-:+1: process applies.
 
 There are a few exceptions that can lead a project maintainer to merge a PR as-is, without any review:
 - A PR opened using the "Revert" button on GitHub, after an earlier PR broke the `master` branch. **No other changes to the original PR may be merged without reviews.**
