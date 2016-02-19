@@ -14,7 +14,7 @@ The primary duty of a project maintainer is to review opened PRs ([process detai
 
 People listed below are the project maintainers of The Lounge, along with a few areas of the project that they responsible for. They should not limit their reviews to these areas only, but should be pinged whenever another reviewer acts on a ticket related to them.
 
-- **[@astorije](https://github.com/astorije)**: UX, (future) package system, overall overview of the entire project
+- **[@astorije](https://github.com/astorije)**: UX, (future) package system, overall overview of the entire project, releases
 - **[@JocelynDelalande](https://github.com/JocelynDelalande)** (`JocelynD` on the IRC channel): Documentation, privacy, security
 - **[@wizardfrag](https://github.com/wizardfrag)** (`CornishPasty` on the IRC channel): IRC core, UX
 - **[@xPaw](https://github.com/xPaw)**: IRC core
