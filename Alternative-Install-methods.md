@@ -3,7 +3,7 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
 - Unofficial [YunoHost app](https://github.com/Kloadut/shout_ynh) ***Needs transfer from Shout to The Lounge (see [open issue](https://github.com/Kloadut/shout_ynh/issues/4))***
 - [OpenShift PaaS recipe](https://github.com/Kornagan/openshift-shoutirc) ***Needs transfer from Shout to The Lounge***
 - [Ansible role using Supervisor to keep The Lounge running](https://github.com/astorije/ansible-lounge)
-- [Bytesized Hosting](https://bytesized-hosting.com/) as an app for Shout. ***Make a request to switch to The Lounge***
+- [Bytesized Hosting](https://bytesized-hosting.com/) as an app for The Lounge.
 - [The Lounge on Docker Hub](https://hub.docker.com/r/w7pea/docker-lounge/) `docker pull W7PEA/docker-lounge` 
 - [ArchLinux AUR package](https://aur.archlinux.org/packages/thelounge/)
   The package provides both a system and a user service to allow you to run The Lounge as your liking. Simply build and install the AUR package, and start the service:
