@@ -150,6 +150,7 @@ Here are the parameters to set (unspecified values must be left blank or uncheck
 For management purposes, here are the repositories where the bot has been enabled:
 
 - [x] [thelounge/lounge](https://github.com/thelounge/lounge)
+- [x] [thelounge/lounge-bot](https://github.com/thelounge/lounge-bot)
 - [x] [thelounge/thelounge.github.io](https://github.com/thelounge/thelounge.github.io)
 
 ## Release The Lounge
@@ -179,4 +180,5 @@ Don't forget to thank the PR authors in a commit comment!
 For management purposes, here are the repositories where protecting `master` has been enabled:
 
 - [x] [thelounge/lounge](https://github.com/thelounge/lounge)
+- [x] [thelounge/lounge-bot](https://github.com/thelounge/lounge-bot)
 - [x] [thelounge/thelounge.github.io](https://github.com/thelounge/thelounge.github.io)
