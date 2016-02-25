@@ -8,7 +8,7 @@ This page provides our contributors with a broad overview of how we operate, and
 1. [IRC channel](#irc-channel)
   1. [Manage privileges](#manage-privileges)
   1. [Change the topic](#change-the-topic)
-  1. [Set up the GitHub bot](set-up-the-github-bot)
+  1. [Set up the GitHub bot](#set-up-the-github-bot)
 1. [Release The Lounge](#release-the-lounge)
 1. [Protected Branches](#protected-branches)
 
