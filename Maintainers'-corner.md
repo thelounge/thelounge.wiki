@@ -5,6 +5,10 @@ This page provides our contributors with a broad overview of how we operate, and
 1. [Review process](#review-process)
 1. [Test a PR locally](#test-a-pr-locally)
 1. [Labels](#labels)
+1. [IRC channel](#irc-channel)
+  1. [Manage privileges](#manage-privileges)
+  1. [Change the topic](#change-the-topic)
+  1. [Set up the GitHub bot](set-up-the-github-bot)
 1. [Release The Lounge](#release-the-lounge)
 1. [Protected Branches](#protected-branches)
 
@@ -92,6 +96,62 @@ Most of them will either be given `bug` or `enhancement` and, later, `second rev
 - `wontfix`: Tickets that, after discussion and explanation, will not be fixed
   or implemented.
 
+## IRC channel
+
+The official IRC channel of the project is `#thelounge` and is registered to us.
+
+### Manage privileges
+
+To know who has what privileges on the channel, run:
+
+```
+/msg ChanServ flags #thelounge
+```
+
+Existing project maintainers are given `op` status (not automatically) and are automatically voiced.
+
+When a new project maintainer joins the organization, ask them to be registered and identified with NickServ, then run:
+
+```
+/msg ChanServ flags #thelounge <nickname> +oV
+```
+
+The counterpart when they leave is simply:
+
+```
+/msg ChanServ flags #thelounge <nickname> -oV
+```
+
+### Change the topic
+
+```
+/msg ChanServ op <own-nickname>
+/topic New topic
+/msg ChanServ deop <own-nickname>
+```
+
+### Set up the GitHub bot
+
+It must be set as a webhook on the web interface, for each repository of the organization.<br>
+Before anything, this has been run on the channel:
+
+```
+/msg ChanServ set #thelounge mlock -nc
+```
+
+Here are the parameters to set (unspecified values must be left blank or unchecked):
+
+> Server: **chat.freenode.net**<br>
+> Room: **#thelounge**<br>
+> Nick: **GitHub-TheLounge**<br>
+> Message without join: **yes**<br>
+> Active: **yes**
+
+For management purposes, here are the repositories where the bot has been enabled:
+
+- [x] [thelounge/lounge](https://github.com/thelounge/lounge)
+- [x] [thelounge/thelounge.github.io](https://github.com/thelounge/thelounge.github.io)
+
 ## Release The Lounge
 
 1. Update the [change log](https://github.com/thelounge/lounge/CHANGELOG.md) using the template provided in its comments.
@@ -116,7 +176,7 @@ Don't forget to thank the PR authors in a commit comment!
 `master` is a protected branch on all repositories of the organization: force pushing is disabled and they cannot be deleted.<br>
 [More details here](https://help.github.com/articles/about-protected-branches/).
 
-For management purposes, here are the repositories when protecting `master` has been enabled:
+For management purposes, here are the repositories where protecting `master` has been enabled:
 
 - [x] [thelounge/lounge](https://github.com/thelounge/lounge)
 - [x] [thelounge/thelounge.github.io](https://github.com/thelounge/thelounge.github.io)
