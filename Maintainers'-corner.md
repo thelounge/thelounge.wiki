@@ -16,7 +16,7 @@ People listed below are the project maintainers of The Lounge, along with a few 
 
 - **[@astorije](https://github.com/astorije)**: UX, (future) package system, overall overview of the entire project, releases
 - **[@JocelynDelalande](https://github.com/JocelynDelalande)** (`JocelynD` on the IRC channel): Documentation, privacy, security
-- **[@wizardfrag](https://github.com/wizardfrag)** (`CornishPasty` on the IRC channel): IRC core, UX
+- **[@maximepoulin64](https://github.com/maximepoulin64)** (`Max-P` on the IRC channel): Performance, Bugs
 - **[@xPaw](https://github.com/xPaw)**: IRC core
 - **[@YaManicKill](https://github.com/YaManicKill)**: (future) package system, overall overview of the entire project
 
