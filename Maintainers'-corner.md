@@ -26,6 +26,8 @@ People listed below are the project maintainers of The Lounge, along with a few 
 
 Maintainers should also keep an eye on Shout's [commit history](https://github.com/erming/shout/commits/master) and [recently closed PRs](https://github.com/erming/shout/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc), and open PRs with cherry-picked changes when necessary.
 
+Additionally, **[@MaxLeiter](https://github.com/MaxLeiter)** (`Giraffe_` on the IRC channel) is in charge of maintaining the [repository for the `lounge-bot`](https://github.com/thelounge/lounge-bot) as well as the [demo](http://avatar.playat.ch:1000/).
+
 ## Review process
 
 Each PR must be reviewed and approved by 2 project maintainers minimum. Approving a PR means giving a :+1: in a comment.
