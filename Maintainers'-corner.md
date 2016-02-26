@@ -127,9 +127,7 @@ The counterpart when they leave is simply:
 ### Change the topic
 
 ```
-/msg ChanServ op <own-nickname>
-/topic New topic
-/msg ChanServ deop <own-nickname>
+/msg ChanServ topic #thelounge <topic>
 ```
 
 ### Set up the GitHub bot
