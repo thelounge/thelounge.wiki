@@ -31,6 +31,15 @@ body,
 ```
 
 
+## Hide ident and hostmasks
+Removes the `(~ident@irc.example.com)` part from join/part/quit actions, until we redo the settings page to support that option natively.
+```css
+#chat .hostmask {
+	display: none;
+}
+```
+
+
 ## Display nicks as `<Nick>`
 > ```
 0:00 <Nick> Hello!
