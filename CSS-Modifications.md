@@ -1,0 +1,126 @@
+# CSS Modifications
+As of version 1.3.0 with the addition of [#83](), The Lounge allows users to add custom CSS rules to customize and tweak some parts of the client dynamically.
+
+This page aims to document a few of useful tweaks people have come up with so far.
+
+
+## Better CSS box
+The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
+```css
+/* Better CSS box */
+#user-specified-css-input {
+	font-family: monospace;
+	height: 400px;
+}
+```
+
+
+## Change the font
+```css
+/* Change everything's font */
+body,
+#windows .header,
+#windows .header .title,
+#windows .header .button,
+#chat .messages,
+#chat .search,
+#form #input,
+#form #submit {
+	font-family: "Comic Sans Ms";
+}
+```
+
+
+## Display nicks as `<Nick>`
+```css
+/* <Nick> */
+.messages .user:before {
+	content: "<";
+}
+.messages .user:after {
+	content: ">";
+}
+```
+
+
+## Compact sidebar
+This modification makes the sidebar appear more compact, which helps displaying more channels for people on a lot of networks/channels.
+```css
+/* Compact sidebar */
+#sidebar .networks {
+	padding: 6px 2px 6px 30px;
+}
+#sidebar .network {
+	margin-bottom: 10px;
+}
+#sidebar .chan {
+	margin-right: 20px;
+	padding: 2px 5px 4px 5px;
+	width: auto;
+	border-bottom: #3c485c 1px solid;
+}
+#sidebar .chan:before {
+	display: none;
+}
+#sidebar .chan .badge {
+	margin-top: -1px;
+	right: 5px !important;
+}
+#sidebar .chan .close {
+	top: 2px; right: -5px;
+}
+```
+
+
+## No nick indent
+```css
+/* No nick indent */
+#chat .messages {
+	display: block;
+	padding: 5px 10px;
+}
+#chat .msg {
+	display: block;
+	padding: 2px 0;
+}
+#chat .msg:last-child {
+	height: auto;
+}
+#chat .time {
+	display: inline;
+}
+#chat .from,
+#chat .text {
+	background: none;
+	border: 0;
+	display: inline;
+	padding: 0;
+}
+#chat .wrap {
+	display: inline;
+}
+```
+
+
+## Last join/part/quit only
+This one is a bit strange. It hides all join, part and quit events from the chat log except if it is the last message of the channel. Its use is pretty limited, but it gives the possibility to see those events on big channels without having the window filled with them. Appears to work best on mildly active channels.
+```css
+/* Only show last join/part/quit messages */
+#chat .msg.join,
+#chat .msg.part,
+#chat .msg.quit {
+	display: none;
+}
+#chat .msg.join:last-child,
+#chat .msg.part:last-child,
+#chat .msg.quit:last-child {
+	display: table-row !important;
+}
+@media (max-width: 479px) {
+	#chat .msg.join:last-child,
+	#chat .msg.part:last-child,
+	#chat .msg.quit:last-child {
+		display: inline;
+	}
+}
+```
