@@ -32,6 +32,10 @@ body,
 
 
 ## Display nicks as `<Nick>`
+> ```
+0:00 <Nick> Hello!
+```
+
 ```css
 /* <Nick> */
 .messages .user:before {
@@ -73,6 +77,18 @@ This modification makes the sidebar appear more compact, which helps displaying 
 
 
 ## No nick indent
+Always displays the chat window in the mobile form. It prevents messages from being aligned to the same column and instead displays messages right by the nick. Turns this:
+> ```
+0:00                       <nick> Hello!
+0:01  <UserWithAVeryVeryLongNick> Hi
+```
+
+into this:
+> ```
+0:00  <nick> Hello!
+0:01  <UserWithAVeryVeryLongNick> Hi
+```
+
 ```css
 /* No nick indent */
 #chat .messages {
