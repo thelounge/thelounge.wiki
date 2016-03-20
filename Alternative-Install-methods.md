@@ -1,7 +1,7 @@
 Canonical deployment method is [in the documentation](https://thelounge.github.io/docs/getting_started/install.html) but there are other platform-specific ways, some of them are easier to use than regular install, depending on your platform:
 
 - Unofficial [YunoHost app](https://github.com/Kloadut/shout_ynh) ***Needs transfer from Shout to The Lounge (see [open issue](https://github.com/Kloadut/shout_ynh/issues/4))***
-- [OpenShift PaaS recipe](https://github.com/Kornagan/openshift-shoutirc) ***Needs transfer from Shout to The Lounge***
+- [OpenShift PaaS/online recipe](https://github.com/tomnx/openshift-loungeirc) 
 - [Ansible role using Supervisor to keep The Lounge running](https://github.com/astorije/ansible-lounge)
 - [Bytesized Hosting](https://bytesized-hosting.com/) as an app for The Lounge.
 - [The Lounge on Docker Hub](https://hub.docker.com/r/w7pea/docker-lounge/) `docker pull W7PEA/docker-lounge` 
