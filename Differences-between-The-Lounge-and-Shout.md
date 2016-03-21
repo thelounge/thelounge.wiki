@@ -11,6 +11,7 @@ Here are the additions made to The Lounge v1.4.0 compared to Shout v0.53.0:
 - Public instances can be locked to a single IRC network
 - Unknown commands are sent to the IRC server instead of being ignored
 - `/invite <nick> <channel>` is supported, as well as `/invite <nick>` to invite a user to the current channel, and a notification gets triggered for them
+- Improved `/connect` command
 - Action messages (joins, nick changes, ...) are human-readable
 - Hostmasks are displayed in `join`/`part`/`quit` messages
 - Emitted notices are sent back to the user
@@ -27,4 +28,3 @@ Here are the additions made to The Lounge v1.4.0 compared to Shout v0.53.0:
 - More disclosure with badges for CI and dependency tracking
 - There is no need to compile assets when contributing
 - All JS and CSS files are automatically linted
-- Improved `/connect` command
