@@ -2,23 +2,29 @@ If you land on this project after visiting the original project, [Shout](https:/
 
 This page only gathers the technical differences between the two projects. It is a summary of the features and improvements added on The Lounge. For a more comprehensive and detailed list, take a look at the [change log](https://github.com/thelounge/lounge/blob/master/CHANGELOG.md).
 
-Here are the additions made to The Lounge v1.3.0 compared to Shout v0.53.0:
+Here are the additions made to The Lounge v1.4.0 compared to Shout v0.53.0:
 
+- Built-in support for HTTP/2
 - Users can change their passwords in the settings
 - Users can set custom CSS to be applied to the client
 - The Lounge can be proxied behind a `/path/` URL
 - Public instances can be locked to a single IRC network
+- Unknown commands are sent to the IRC server instead of being ignored
 - `/invite <nick> <channel>` is supported, as well as `/invite <nick>` to invite a user to the current channel, and a notification gets triggered for them
 - Action messages (joins, nick changes, ...) are human-readable
 - Hostmasks are displayed in `join`/`part`/`quit` messages
 - Emitted notices are sent back to the user
-- Better notifications
+- Better notifications and better integration with the browsers
 - Customizable ability to emit notifications on all messages
 - Favicon changes color with new messages
+- Right-click and dropdown context menus
+- Nice `whois` information
 - Many bug fixes and performance improvements
 - Many minor UI improvements
+- Fully up-to-date dependencies
 - Slightly more up-to-date documentation
-- Slightly more up-to-date dependencies
+- Some tests to help discovering regressions over time
 - More disclosure with badges for CI and dependency tracking
 - There is no need to compile assets when contributing
 - All JS and CSS files are automatically linted
+- Improved `/connect` command
