@@ -2,9 +2,10 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
 
 - Unofficial [YunoHost app](https://github.com/Kloadut/shout_ynh) ***Needs transfer from Shout to The Lounge (see [open issue](https://github.com/Kloadut/shout_ynh/issues/4))***
 - [OpenShift Online recipe](https://github.com/tomnx/openshift-thelounge) 
+
 Start by creating a Node.js application:
 
-    rhc app create <appname> nodejs-0.10 --from-code=https://github.com/tomnx/openshift-thelounge.git
+    `rhc app create <appname> nodejs-0.10 --from-code=https://github.com/tomnx/openshift-thelounge.git`
 
 Connect to your application remotely using SSH:
 
