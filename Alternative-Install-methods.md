@@ -27,4 +27,4 @@ Additionally, remove the default user (optional):
   The package provides both a system and a user service to allow you to run The Lounge as your liking. Simply build and install the AUR package, and start the service:
   - **[System](https://wiki.archlinux.org/index.php/Systemd):** `systemctl start thelounge.service`. The configuration is stored in `/etc/thelounge`and runs as `thelounge` user.
   - **[User](https://wiki.archlinux.org/index.php/Systemd/User):** `systemctl --user start thelounge.service`. The configuration is stored in your home directory in `~/.lounge`.
-- [Cozy](https://cozy.io/en/) has an app for Shout **Follow-up with them about transitioning to The Lounge**
+- [Cozy](https://cozy.io/en/) has an app for The Lounge
