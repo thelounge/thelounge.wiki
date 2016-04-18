@@ -153,7 +153,7 @@ This one is a bit strange. It hides all join, part and quit events from the chat
 ## Hide the sidebar close button
 Don't you just hate having that close button on the active channel? So do I. Here's how you get rid of it.
 ```css
-.close{
+.close {
 	display:none;
 }
 ```
@@ -162,21 +162,17 @@ Don't you just hate having that close button on the active channel? So do I. Her
 A nice addition to the compact sidebar, this also makes it thinner.
 ```css
 /*Thinner sidebar*/
-#sidebar{
+#sidebar,
+#footer,
+.tse-scroll-content {
     width: 150px /*Change this to choose a width, change all the other 150pxs to the same*/
 }
-.tse-scroll-content{
-    width: 150px
-}
-#main{
+
+#main {
     left: 150px
 }
 
-#footer{
-    width: 150px
-}
-
-#sidebar div.chan{
+#sidebar div.chan {
     width: 120px /*Change this to roughly 20-30px less than the width*/
 }
 ```
