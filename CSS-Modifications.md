@@ -158,14 +158,14 @@ Don't you just hate having that close button on the active channel? So do I. Her
 }
 ```
 
-## Thinner sidebar
+## Thinner channel sidebar
 A nice addition to the compact sidebar, this also makes it thinner.
 ```css
 /*Thinner sidebar*/
 #sidebar,
 #footer,
 .tse-scroll-content {
-    width: 150px /*Change this to choose a width, change all the other 150pxs to the same*/
+    width: 150px /*Change this to choose a width, change #main to the same*/
 }
 
 #main {
@@ -174,5 +174,17 @@ A nice addition to the compact sidebar, this also makes it thinner.
 
 #sidebar div.chan {
     width: 120px /*Change this to roughly 20-30px less than the width*/
+}
+```
+
+## Thinner user sidebar
+Does the same as thinner channel sidebar, but for the users sidebar.
+```css
+/*Thinner user sidebar*/
+#chat .sidebar {
+    width: 150px
+}
+#chat .chat {
+    right: 150px
 }
 ```
