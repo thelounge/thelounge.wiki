@@ -149,3 +149,11 @@ This one is a bit strange. It hides all join, part and quit events from the chat
 	}
 }
 ```
+
+## Hide the sidebar close button
+Don't you just hate having that close button on the active channel? So do I. Here's how you get rid of it.
+```css
+.close{
+	display:none;
+}
+```
