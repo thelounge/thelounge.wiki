@@ -188,3 +188,43 @@ Does the same as thinner channel sidebar, but for the users sidebar.
     right: 150px
 }
 ```
+
+## Disable all colors
+Doesn't show IRC colors anywhere.
+
+```css
+/* No colors */
+#chat .irc-fg1,
+#chat .irc-fg2,
+#chat .irc-fg3,
+#chat .irc-fg4,
+#chat .irc-fg5,
+#chat .irc-fg6,
+#chat .irc-fg7,
+#chat .irc-fg8,
+#chat .irc-fg9,
+#chat .irc-fg10,
+#chat .irc-fg11,
+#chat .irc-fg12,
+#chat .irc-fg13,
+#chat .irc-fg14,
+#chat .irc-fg15,
+#chat .irc-bg1,
+#chat .irc-bg2,
+#chat .irc-bg3,
+#chat .irc-bg4,
+#chat .irc-bg5,
+#chat .irc-bg6,
+#chat .irc-bg7,
+#chat .irc-bg8,
+#chat .irc-bg9,
+#chat .irc-bg10,
+#chat .irc-bg11,
+#chat .irc-bg12,
+#chat .irc-bg13,
+#chat .irc-bg14,
+#chat .irc-bg15 {
+	color: inherit !important;
+	background: transparent;
+}
+```
