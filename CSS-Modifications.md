@@ -3,17 +3,17 @@ As of version 1.3.0 with the addition of [#83](), The Lounge allows users to add
 
 This page aims to document a few of useful tweaks people have come up with so far.
 
-1. Better CSS box
-1. Change the font
-1. Hide ident and hostmasks
-1. Display nicks as `<Nick>`
-1. Compact sidebar
-1. No nick indent
-1. Last join/part/quit only
-1. Hide the sidebar close button
-1. Thinner channel sidebar
-1. Thinner user sidebar
-1. Disable all colors
+1. [Better CSS box](#better-css-box)
+1. [Change the font](#change-the-font)
+1. [Hide ident and hostmasks](#hide-ident-and-hostmasks)
+1. [Display nicks as `<Nick>`](#display-nicks-as-nick)
+1. [Compact sidebar](#compact-sidebar)
+1. [No nick indent](#no-nick-indent)
+1. [Last join/part/quit only](#last-joinpartquit-only)
+1. [Hide the sidebar close button](#hide-the-sidebar-close-button)
+1. [Thinner channel sidebar](#thinner-channel-sidebar)
+1. [Thinner user sidebar](#thinner-user-sidebar)
+1. [Disable all colors](#disable-all-colors)
 
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
