@@ -25,7 +25,10 @@ People listed below are the project maintainers of The Lounge, along with a few 
 
 Maintainers should also keep an eye on Shout's [commit history](https://github.com/erming/shout/commits/master) and [recently closed PRs](https://github.com/erming/shout/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc), and open PRs with cherry-picked changes when necessary.
 
-Additionally, **[@MaxLeiter](https://github.com/MaxLeiter)** (`Giraffe_` on the IRC channel) is in charge of maintaining the [repository for the `lounge-bot`](https://github.com/thelounge/lounge-bot) as well as the [demo](http://avatar.playat.ch:1000/).
+Additionally, the following folks are not core maintainers, but help with other projects of the organization:
+
+- **[@MaxLeiter](https://github.com/MaxLeiter)** (`Giraffe_` on the IRC channel) is in charge of maintaining the [repository for the `lounge-bot`](https://github.com/thelounge/lounge-bot) as well as the [demo](http://avatar.playat.ch:1000/).
+- **[@williamboman](https://github.com/williamboman)** (`Impaloo` on the IRC channel) oversees the [Docker container](https://github.com/thelounge/docker-lounge).
 
 ## Review process
 
