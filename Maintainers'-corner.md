@@ -8,7 +8,6 @@ This page provides our contributors with a broad overview of how we operate, and
 1. [IRC channel](#irc-channel)
   1. [Manage privileges](#manage-privileges)
   1. [Change the topic](#change-the-topic)
-  1. [Set up the GitHub bot](#set-up-the-github-bot)
 1. [Release The Lounge](#release-the-lounge)
 1. [Protected Branches](#protected-branches)
 
@@ -129,29 +128,6 @@ The counterpart when they leave is simply:
 ```
 /msg ChanServ topic #thelounge <topic>
 ```
-
-### Set up the GitHub bot
-
-It must be set as a webhook on the web interface, for each repository of the organization.<br>
-Before anything, this has been run on the channel:
-
-```
-/msg ChanServ set #thelounge mlock -nc
-```
-
-Here are the parameters to set (unspecified values must be left blank or unchecked):
-
-> Server: **chat.freenode.net**<br>
-> Room: **#thelounge**<br>
-> Nick: **GitHub-TheLounge**<br>
-> Message without join: **yes**<br>
-> Active: **yes**
-
-For management purposes, here are the repositories where the bot has been enabled:
-
-- [x] [thelounge/lounge](https://github.com/thelounge/lounge)
-- [x] [thelounge/lounge-bot](https://github.com/thelounge/lounge-bot)
-- [x] [thelounge/thelounge.github.io](https://github.com/thelounge/thelounge.github.io)
 
 ## Release The Lounge
 
