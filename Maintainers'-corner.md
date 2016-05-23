@@ -140,14 +140,16 @@ The counterpart when they leave is simply:
 
 3. In a terminal, make sure you are on `master` and completely up-to-date with the remote server, then run:
   ```sh
-npm version (major|minor|patch) # Updates the version in the `package.json` file, commits it and creates a tag for it.
-git push --follow-tags          # Pushes the commit and the tag to the remote server.
+npm version (major|minor|patch|vX.Y.Z-pre.N) # Updates the version in the `package.json` file, commits it and creates a tag for it.
+git push --follow-tags                       # Pushes the commit and the tag to the remote server.
 ```
   **Do not blindly push all tags with `git push --tags`.** `--follow-tags` will not push *all* the local tags, only the one referenced by commits which are pushed with the git push.
 
 4. Go to the [release list](https://github.com/thelounge/lounge/releases), click on the new tag, then on "Edit tag", and copy/paste the change log entry to the new release title and description.
 
 5. That's all! After pushing the tag, Travis CI will build and, if successful, publish it to the [npm package](https://www.npmjs.com/package/thelounge).
+
+6. (Optional) If publishing a prerelease, set `npm dist-tag add thelounge@vX.Y.Z-pre.N next` and `npm dist-tag add thelounge@vPRE.VIO.US latest` **Improve this step**
 
 Don't forget to thank the PR authors in a commit comment!
 
