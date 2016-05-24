@@ -14,6 +14,7 @@ This page aims to document a few of useful tweaks people have come up with so fa
 1. [Thinner channel sidebar](#thinner-channel-sidebar)
 1. [Thinner user sidebar](#thinner-user-sidebar)
 1. [Disable all colors](#disable-all-colors)
+1. [Hide user label](#hide-user-label)
 
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
@@ -237,5 +238,17 @@ Doesn't show IRC colors anywhere.
 #chat .irc-bg15 {
 	color: inherit !important;
 	background: transparent;
+}
+```
+
+## Hide user label
+```css
+/* Hise user label in user input */
+#nick {
+    display: none;
+}
+
+#form #input {
+    padding-left: 10px !important;
 }
 ```
