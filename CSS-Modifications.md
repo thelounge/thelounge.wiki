@@ -243,7 +243,7 @@ Doesn't show IRC colors anywhere.
 
 ## Hide user label
 ```css
-/* Hise user label in user input */
+/* Hide user label in user input */
 #nick {
     display: none;
 }
