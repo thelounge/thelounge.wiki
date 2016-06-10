@@ -1,0 +1,26 @@
+This makes _The Lounge_ available under https://yourdomain.net/irc/.  
+Your installation of _The Lounge_ must be configured to bind to host `127.0.0.1`, port `9000`
+
+## nginx
+
+Here is a configuration for nginx as a reverse proxy for _The Lounge_:
+
+```
+location /irc/ {
+	proxy_pass http://localhost:9000/;
+	proxy_http_version 1.1;
+	proxy_set_header Connection "upgrade";
+	proxy_set_header Upgrade $http_upgrade;
+	proxy_set_header X-Forwarded-For $remote_addr;
+}
+```
+
+## Apache
+
+```
+ProxyVia On
+ProxyRequests Off
+ProxyPass /irc/ http://localhost:9000/
+ProxyPassReverse /irc/ http://localhost:9000/
+ProxyPreserveHost on
+```
