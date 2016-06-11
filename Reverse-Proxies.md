@@ -1,6 +1,8 @@
 This makes _The Lounge_ available under https://yourdomain.net/irc/.  
 Your installation of _The Lounge_ must be configured to bind to host `127.0.0.1`, port `9000`
 
+You must also enable `reverseProxy` option to use the correct header passed from the front end server using the `X-Forwarded-For` header.
+
 ## nginx
 
 Here is a configuration for nginx as a reverse proxy for _The Lounge_:
