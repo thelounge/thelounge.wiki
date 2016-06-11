@@ -29,3 +29,12 @@ ProxyPass /irc/ http://localhost:9000/
 ProxyPassReverse /irc/ http://localhost:9000/
 ProxyPreserveHost on
 ```
+
+## Caddy
+```
+proxy /irc/ http://localhost:9000 {
+	proxy_header X-Forwarded-For {remote}
+	without /irc/
+	websocket
+}
+```
