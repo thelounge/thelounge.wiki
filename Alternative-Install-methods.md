@@ -4,7 +4,7 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
 - OpenShift Online recipe - todo update for latest nodejs (post irc-fw merge does not work with nodejs 0.10).
 - [Ansible role using Supervisor to keep The Lounge running](https://github.com/astorije/ansible-lounge)
 - [Bytesized Hosting](https://bytesized-hosting.com/) as an app for The Lounge.
-- [The Lounge on Docker Hub](https://hub.docker.com/r/w7pea/docker-lounge/) `docker pull W7PEA/docker-lounge` 
+- [The Lounge on Docker Hub](https://hub.docker.com/r/thelounge/lounge/) `docker pull thelounge/lounge` 
 - [ArchLinux AUR package](https://aur.archlinux.org/packages/thelounge/)
   The package provides both a system and a user service to allow you to run The Lounge as your liking. Simply build and install the AUR package, and start the service:
   - **[System](https://wiki.archlinux.org/index.php/Systemd):** `systemctl start thelounge.service`. The configuration is stored in `/etc/thelounge`and runs as `thelounge` user.
