@@ -14,6 +14,9 @@ location /irc/ {
 	proxy_set_header Connection "upgrade";
 	proxy_set_header Upgrade $http_upgrade;
 	proxy_set_header X-Forwarded-For $remote_addr;
+
+	# by default nginx times out connections in one minute
+	proxy_read_timeout 1d;
 }
 ```
 
@@ -30,6 +33,9 @@ ProxyRequests Off
 ProxyPass /irc/ http://localhost:9000/
 ProxyPassReverse /irc/ http://localhost:9000/
 ProxyPreserveHost on
+
+# by default apache times out connections in one minute
+ProxyTimeout 86400
 ```
 
 ## Caddy
