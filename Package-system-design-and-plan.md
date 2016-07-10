@@ -53,7 +53,6 @@ Packages will want to interact with The Lounge through the following parts of Th
 - Client-side
   - Emojis
   - Markdown support (or else)
-  - Define custom highlights to receive notifications about
   - Upload multi-line messages to server or paste-service (like IRCCloud)
 
 ## Deliverables
