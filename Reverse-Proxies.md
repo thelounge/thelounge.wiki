@@ -46,3 +46,15 @@ proxy /irc/ http://localhost:9000 {
 	websocket
 }
 ```
+
+## Haproxy
+This makes _The Lounge_ available under https://thelounge.yourdomain.net.
+```
+frontend  main
+    bind *:1000
+    acl thelounge_site   hdr(host)  thelounge.yourdomain.net
+    use_backend thelounge       if thelounge_site
+
+backend thelounge
+    server      thelounge 127.0.0.1:9000
+```
