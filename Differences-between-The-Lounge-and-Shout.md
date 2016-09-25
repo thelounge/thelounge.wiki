@@ -5,6 +5,15 @@ This page only gathers the technical differences between the two projects. It is
 Here are the additions made to The Lounge v1.5.0 compared to Shout v0.53.0:
 
 <!-- - Different IRC back-end: The Lounge uses [irc-framework](https://github.com/kiwiirc/irc-framework), while Shout uses the outdated [Slate](https://github.com/slate/slate-irc) library. -->
+- WEBIRC
+- oidentd
+- LDAP
+- Partial IRCv3 compliance
+- Auto-reconnection
+- In-channel unread marker
+- Custom highlights
+- Auto-expanding message input
+- Client-side theme selector
 - Can limit in-memory chat history size
 - Built-in support for HTTP/2
 - Users can change their passwords in the settings
