@@ -15,7 +15,7 @@ This page aims to document a few of useful tweaks people have come up with so fa
 1. [Thinner user sidebar](#thinner-user-sidebar)
 1. [Disable all colors](#disable-all-colors)
 1. [Hide user label](#hide-user-label)
-1. [Change self-message color](#self-message-color)
+1. [Change self-message color](#change-self-message-color)
 
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
