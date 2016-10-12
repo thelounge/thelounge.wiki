@@ -1,6 +1,6 @@
 As of version 1.3.0 with the addition of [#83](), The Lounge allows users to add custom CSS rules to customize and tweak some parts of the client dynamically.
 
-This page aims to document a few of useful tweaks people have come up with so far.
+This page aims to document a few of the useful tweaks people have come up with so far.
 
 1. [Better CSS box](#better-css-box)
 1. [Change the font](#change-the-font)
