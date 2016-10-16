@@ -9,3 +9,4 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
   - **[System](https://wiki.archlinux.org/index.php/Systemd):** `systemctl start thelounge.service`. The configuration is stored in `/etc/thelounge`and runs as `thelounge` user.
   - **[User](https://wiki.archlinux.org/index.php/Systemd/User):** `systemctl --user start thelounge.service`. The configuration is stored in your home directory in `~/.lounge`.
 - [Cozy](https://cozy.io/en/) has an app for The Lounge
+- [Cloudron](https://cloudron.io/) has The Lounge on it's app store
