@@ -10,4 +10,4 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
   - **[User](https://wiki.archlinux.org/index.php/Systemd/User):** `systemctl --user start thelounge.service`. The configuration is stored in your home directory in `~/.lounge`.
 - [Cozy](https://cozy.io/en/) has an app for The Lounge
 - [Cloudron](https://cloudron.io/) has The Lounge on it's app store
-- [linuxservers.io](https://hub.docker.com/r/lsioarmhf/thelounge/) provides ARMHF docker images
+- [linuxserver.io](https://hub.docker.com/r/lsioarmhf/thelounge/) provides ARMHF docker images
