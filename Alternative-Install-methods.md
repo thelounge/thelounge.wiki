@@ -1,6 +1,6 @@
 Canonical deployment method is [in the documentation](https://thelounge.github.io/docs/getting_started/install.html) but there are other platform-specific ways, some of them are easier to use than regular install, depending on your platform:
 
-- [OpenShift Online recipe](https://github.com/pacbard/openshift-thelounge) for the Lounge. Note: this app requires a patched version of [irc-framework](https://github.com/kiwiirc/irc-framework) to properly work on Openshift. This patched version of [irc-framework](https://github.com/pacbard/irc-framework) is automatically installed by the app.
+- [OpenShift Online recipe](https://github.com/pacbard/openshift-thelounge) for the Lounge.
 - [Ansible role using Supervisor to keep The Lounge running](https://github.com/astorije/ansible-lounge)
 - [Bytesized Hosting](https://bytesized-hosting.com/) has an app for The Lounge.
 - [The Lounge on Docker Hub](https://hub.docker.com/r/thelounge/lounge/) `docker pull thelounge/lounge` 
