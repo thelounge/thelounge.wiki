@@ -1,3 +1,3 @@
-One day, we will have proper theme management. Until that day comes, this page is a non-exhaustive list of themes that people have created so far:
+One day, we will have proper theme management. Until that day comes, this page is a non-exhaustive list of themes that people have created so far. Just drop the css file under `client/themes/` to have it show up in the drop down list on the settings page.
 
 - **[Neuron](https://github.com/easymac/lounge-neuron)** by [@easymac](https://github.com/easymac)
