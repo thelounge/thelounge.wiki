@@ -18,7 +18,6 @@ The primary duty of a project maintainer is to review opened PRs ([process detai
 People listed below are the project maintainers of The Lounge, along with a few areas of the project that they responsible for. They should not limit their reviews to these areas only, but should be pinged whenever another reviewer acts on a ticket related to them.
 
 - **[@astorije](https://github.com/astorije)**: UX, (future) package system, overall overview of the entire project, releases
-- **[@JocelynDelalande](https://github.com/JocelynDelalande)** (`JocelynD` on the IRC channel): Documentation, privacy, security
 - **[@maxpoulin64](https://github.com/maxpoulin64)** (`Max-P` on the IRC channel): Performance, bugs
 - **[@xPaw](https://github.com/xPaw)**: IRC core
 - **[@YaManicKill](https://github.com/YaManicKill)**: (future) package system, overall overview of the entire project
@@ -32,27 +31,14 @@ Additionally, the following folks are not core maintainers, but help with other 
 
 ## Review process
 
-Each PR must be reviewed and approved by 2 project maintainers minimum. Approving a PR means giving a :+1: in a comment.
-
-Here is the typical review process:
-
-1. Alice sees an unreviewed PR, so she decides to give it a shot.
-2. She opens it, self-assigns herself to the PR, and sets the proper label(s).
-3. She gives a thorough review, tests locally and comments wherever something needs to be changed by the author.
-4. When she is happy with the PR, she gives her :+1: and assigns the `second review needed` label.
-5. Later, Bob stops by and looks at the [list of PRs already reviewed once](https://github.com/thelounge/lounge/pulls?q=is%3Aopen+is%3Apr+label%3A%22second+review+needed%22).
-6. He decides to open the PR Alice reviewed earlier, and potentially makes additional comments.
-7. When Bob is happy with the PR, he gives his :+1: and, unless Alice has withdrawn her approval, he merges the PR and removes the `second review needed` label.
-
-For this process to work, there must be sufficient reviewers regularly stopping by the [list of PRs already reviewed once](https://github.com/thelounge/lounge/pulls?q=is%3Aopen+is%3Apr+label%3A%22second+review+needed%22). In fact, this should be the first thing they look at when they spend some time on the project.
+Each PR must be reviewed and approved by 2 project maintainers minimum using GitHub reviews ("Review changes" button).
 
 When the change is non-trivial, and in addition to the two reviews, the reviewers should leave extra few days before merging, to make sure other project maintainers can step in if they have concerns.
 
-If the PR comes from a project maintainer **and** is only made of a minor change, only one extra :+1: from another reviewer is required. If the change is more involved, the 2-:+1: process applies.
+If the PR comes from a project maintainer **and** is only made of a minor change, only one review from another reviewer is required. If the change is more involved, the 2-review process applies.
 
 There are a few exceptions that can lead a project maintainer to merge a PR as-is, without any review:
 - A PR opened using the "Revert" button on GitHub, after an earlier PR broke the `master` branch. **No other changes to the original PR may be merged without reviews.**
-- A PR was given all required :+1:s but the project maintainer wants to reword commit messages before merging. The reworded commits should be in a new PR for tracking purposes. **No other changes to the original PR may be merged without reviews.**
 - When making a release, the commit containing the change log entry, the commit containing the version bump, and the tag for this version bump are made directly to the `master` branch. See the [release section](#release-the-lounge) for more details about this.
 
 Project maintainers may also give a :-1: if they have very strong concerns about a PR. Note that a :-1:s are a very drastic measure and thus should be used very sparingly and provided with a thorough explanation and details, either on the PR and/or the IRC channel.
@@ -77,7 +63,7 @@ More details on the [GitHub Help](https://help.github.com/articles/checking-out-
 When someone opens an [issue](https://github.com/thelounge/lounge/issues) or send us
 a [PR](https://github.com/thelounge/lounge/pulls), it should be given the right set of labels.
 
-Most of them will either be given `bug` or `enhancement` and, later, `second review needed`, but here are more details about all of them:
+Most of them will either be given `bug` or `enhancement` and but here are more details about all of them:
 
 - `bug`: Issues that report and PRs that solve any defects that cause
   unexpected behaviors.
@@ -93,8 +79,6 @@ Most of them will either be given `bug` or `enhancement` and, later, `second rev
 - `priority`: Tickets that the core team deemed critical and PRs that the core
   team should look at before others.
 - `question`: Tickets that are actually support cases.
-- `second review needed`: A first reviewer gave his :+1: but now expects a
-  second reviewer to step in before this PR can be merged.
 - `security`: Tickets that describe a security concern or PRs that must be
   reviewed with extra care regarding security.
 - `wontfix`: Tickets that, after discussion and explanation, will not be fixed
