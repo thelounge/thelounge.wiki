@@ -2,9 +2,12 @@ If you land on this project after visiting the original project, [Shout](https:/
 
 This page only gathers the technical differences between the two projects. It is a summary of the features and improvements added on The Lounge. For a more comprehensive and detailed list, take a look at the [change log](https://github.com/thelounge/lounge/blob/master/CHANGELOG.md).
 
-Here are the additions made to The Lounge v2.0.0 compared to Shout v0.53.0:
+Here are the additions made to The Lounge v2.1.0 compared to Shout v0.53.0:
 
-<!-- - Different IRC back-end: The Lounge uses [irc-framework](https://github.com/kiwiirc/irc-framework), while Shout uses the outdated [Slate](https://github.com/slate/slate-irc) library. -->
+- Display wallops in server window
+- Nick can be changed from the UI
+- Menu can be open with a slideout gesture on mobile
+- Support of `/list` to list existing channels
 - Supports Node v4 and up only
 - WEBIRC
 - oidentd
