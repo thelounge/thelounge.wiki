@@ -58,3 +58,11 @@ frontend  main
 backend thelounge
     server      thelounge 127.0.0.1:9000
 ```
+
+## Cloudflare
+Following page rules need to be added if you wish to use Cloudflare DNS for The Lounge:
+```
+Rocket Loader = off
+Browser Cache TTL = 4 hours
+Disable Apps
+```
