@@ -26,7 +26,7 @@ location /irc/ {
 RewriteEngine On
 RewriteCond %{REQUEST_URI}  ^/irc/socket.io        [NC]
 RewriteCond %{QUERY_STRING} transport=websocket    [NC]
-RewriteRule /(.*)           ws://localhost:9000/$1 [P,L]
+RewriteRule /irc/(.*)           ws://localhost:9000/$1 [P,L]
 
 ProxyVia On
 ProxyRequests Off
