@@ -262,8 +262,8 @@ Doesn't show IRC colors anywhere.
 ```
 
 ## Transparent number of messages badge
-```
+```css
 #sidebar .badge {
-    opacity: 0.8
+    opacity: 0.8;
 }
 ```
