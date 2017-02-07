@@ -15,6 +15,7 @@ This page aims to document a few of the useful tweaks people have come up with s
 1. [Disable all colors](#disable-all-colors)
 1. [Hide user label](#hide-user-label)
 1. [Change self-message color](#change-self-message-color)
+1. [Transparent number of messages badge](#transparent-number-of-messages-badge)
 
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
@@ -257,5 +258,12 @@ Doesn't show IRC colors anywhere.
 ```css
 #chat .self .text {
     color: white;
+}
+```
+
+## Transparent number of messages badge
+```
+#sidebar .badge {
+    opacity: 0.8
 }
 ```
