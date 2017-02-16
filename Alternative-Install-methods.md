@@ -11,3 +11,4 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
 - [Cozy](https://cozy.io/en/) has an app for The Lounge
 - [Cloudron](https://cloudron.io/) has The Lounge on its app store ([Source](https://git.cloudron.io/cloudron/thelounge-app), [Demo](https://my-demo.cloudron.me)).
 - [linuxserver.io](https://hub.docker.com/r/lsioarmhf/thelounge/) provides ARMHF docker images
+- [YunoHost app](https://github.com/YunoHost-Apps/thelounge_ynh)
