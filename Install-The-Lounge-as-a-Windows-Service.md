@@ -3,11 +3,13 @@ I don't like starting and stopping The Lounge from a node.js command prompt wind
 We can use https://github.com/coreybutler/node-windows#windows-services to create and manage The Lounge as a Windows Service. 
 
 Simply run the following from a node.js command prompt:
+
 `npm install -g node-windows`
 
 Then we will make a new file in notepad called createTheLoungeService. Remember to save as a .js file. You can save this file anywhere you like.
 
 The contents of said file are:
+
 `var Service = require('node-windows').Service;`
 
 `// Create a new service object`
