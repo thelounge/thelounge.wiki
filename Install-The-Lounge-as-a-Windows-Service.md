@@ -28,6 +28,6 @@ The contents of said file are:
 `svc.install();`
 
 **_Replace USERNAME with your username in the \\unc\\path_**
-Yes, those are intentional \\'s
+Yes, those are intentional double \\'s in the script.
 
 You've now created a service called The Lounge you can start/stop from the services.msc management console.
