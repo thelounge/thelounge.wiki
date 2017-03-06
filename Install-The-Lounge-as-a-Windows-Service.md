@@ -30,4 +30,8 @@ The contents of said file are:
 **_Replace USERNAME with your username in the \\unc\\path_**
 Yes, those are intentional double \\'s in the script.
 
+Now, from a **non** node.js command prompt, call the createTheLoungeService.js file. 
+Ex: C:> C:\users\USERNAME\desktop\createTheLoungeService.js
+Remember to replace USERNAME with your username.
+
 You've now created a service called The Lounge you can start/stop from the services.msc management console.
