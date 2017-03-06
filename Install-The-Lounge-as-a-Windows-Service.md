@@ -11,17 +11,29 @@ Then we will make a new file in notepad called createTheLoungeService. Remember 
 The contents of said file are:
 
 ```var Service = require('node-windows').Service;
+
 // Create a new service object
+
 var svc = new Service({
+
   name:'The Lounge',
+
   description: 'The Lounge IRC Web Client',
+
   script: 'C:\\Users\\USERNAME\\AppData\\Roaming\\npm\\node_modules\\thelounge\\index.js'
+
 });
+
 // Listen for the "install" event, which indicates the
+
 // process is available as a service.
+
 svc.on('install',function(){
+
   svc.start();
+
 });
+
 svc.install();```
 
 **_Replace USERNAME with your username in the \\unc\\path_**
