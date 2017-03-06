@@ -10,32 +10,28 @@ Then we will make a new file in notepad called createTheLoungeService. Remember 
 
 The contents of said file are:
 
-`var Service = require('node-windows').Service;`
-
-`// Create a new service object`
-
-`var svc = new Service({`
-  `name:'The Lounge',`
-  `description: 'The Lounge IRC Web Client',`
-  `script: 'C:\\Users\\USERNAME\\AppData\\Roaming\\npm\\node_modules\\thelounge\\index.js'`
-`});`
-
-`// Listen for the "install" event, which indicates the`
-
-`// process is available as a service.`
-
-`svc.on('install',function(){`
-  `svc.start();`
-`});`
-
-`svc.install();`
+```var Service = require('node-windows').Service;
+// Create a new service object
+var svc = new Service({
+  name:'The Lounge',
+  description: 'The Lounge IRC Web Client',
+  script: 'C:\\Users\\USERNAME\\AppData\\Roaming\\npm\\node_modules\\thelounge\\index.js'
+});
+// Listen for the "install" event, which indicates the
+// process is available as a service.
+svc.on('install',function(){
+  svc.start();
+});
+svc.install();```
 
 **_Replace USERNAME with your username in the \\unc\\path_**
 Yes, those are intentional double \\'s in the script.
 
 Now, from a **non** node.js command prompt, call the createTheLoungeService.js file. 
 
-Ex: C:> C:\users\USERNAME\desktop\createTheLoungeService.js
+Ex: 
+
+`C:> C:\users\USERNAME\desktop\createTheLoungeService.js`
 
 Remember to replace USERNAME with your username.
 
