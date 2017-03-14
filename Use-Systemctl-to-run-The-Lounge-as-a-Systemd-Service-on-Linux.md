@@ -66,4 +66,6 @@ To stop the service, type: `systemctl stop thelounge` and to restart: `systemctl
 
 You now have a service which starts automatically at boot, and to easily start and stop The Lounge!
 
-Enjoy! :+1: 
+Enjoy! :+1:
+
+NOTE2: lounge.deb package can be located at the bottom of the [latest release](https://github.com/thelounge/lounge/releases/latest) to add this automatically.
