@@ -55,7 +55,8 @@ Removes the `(~ident@irc.example.com)` part from join/part/quit actions, until w
 
 
 ## Display nicks as `<Nick>`
-> ```
+
+```
 0:00 <Nick> Hello!
 ```
 
@@ -101,13 +102,15 @@ This modification makes the sidebar appear more compact, which helps displaying 
 
 ## No nick indent
 Always displays the chat window in the mobile form. It prevents messages from being aligned to the same column and instead displays messages right by the nick. Turns this:
-> ```
+
+```
 0:00                       <nick> Hello!
 0:01  <UserWithAVeryVeryLongNick> Hi
 ```
 
 into this:
-> ```
+
+```
 0:00  <nick> Hello!
 0:01  <UserWithAVeryVeryLongNick> Hi
 ```
