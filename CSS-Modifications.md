@@ -17,6 +17,7 @@ This page aims to document a few of the useful tweaks people have come up with s
 1. [Change self-message color](#change-self-message-color)
 1. [Transparent number of messages badge](#transparent-number-of-messages-badge)
 1. [Hide unread marker](#hide-unread-marker)
+1. [Hide join/part/quit in specific channel only](#hide-joinpartquit-in-specific-channel-only)
 
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
@@ -277,4 +278,12 @@ Doesn't show IRC colors anywhere.
 .unread-marker {
     display: none;
 }
+```
+
+## Hide join/part/quit in specific channel only
+Replace #thelounge with channel you want to do this in
+```css
+#chat .chan[data-title="#thelounge"] .msg.quit,
+#chat .chan[data-title="#thelounge"] .msg.part,
+#chat .chan[data-title="#thelounge"] .msg.join { display: none; }
 ```
