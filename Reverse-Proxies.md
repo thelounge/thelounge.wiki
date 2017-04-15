@@ -9,7 +9,7 @@ Here is a configuration for nginx as a reverse proxy for _The Lounge_:
 
 ```nginx
 location /irc/ {
-	proxy_pass http://localhost:9000/;
+	proxy_pass http://127.0.0.1:9000/;
 	proxy_http_version 1.1;
 	proxy_set_header Connection "upgrade";
 	proxy_set_header Upgrade $http_upgrade;
@@ -26,12 +26,12 @@ location /irc/ {
 RewriteEngine On
 RewriteCond %{REQUEST_URI}  ^/irc/socket.io        [NC]
 RewriteCond %{QUERY_STRING} transport=websocket    [NC]
-RewriteRule /irc/(.*)           ws://localhost:9000/$1 [P,L]
+RewriteRule /irc/(.*)           ws://127.0.0.1:9000/$1 [P,L]
 
 ProxyVia On
 ProxyRequests Off
-ProxyPass /irc/ http://localhost:9000/
-ProxyPassReverse /irc/ http://localhost:9000/
+ProxyPass /irc/ http://127.0.0.1:9000/
+ProxyPassReverse /irc/ http://127.0.0.1:9000/
 ProxyPreserveHost on
 
 # by default apache times out connections in one minute
@@ -40,7 +40,7 @@ ProxyTimeout 86400
 
 ## Caddy
 ```
-proxy /irc/ http://localhost:9000 {
+proxy /irc/ http://127.0.0.1:9000 {
 	proxy_header X-Forwarded-For {remote}
 	without /irc/
 	websocket
