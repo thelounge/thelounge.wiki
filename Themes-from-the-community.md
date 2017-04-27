@@ -2,4 +2,4 @@ One day, we will have proper theme management. Until that day comes, this page i
 
 - **[Neuron](https://github.com/easymac/lounge-neuron)** by [@easymac](https://github.com/easymac)
 - **[Synapse](https://github.com/DanielOaks/lounge-synapse)** by [@DanielOaks](https://github.com/DanielOaks)
-- **[Material](https://github.com/zeten30/lounge-material-theme)** by [@easymac](https://github.com/zeten30)
+- **[Material](https://github.com/zeten30/lounge-material-theme)** by [@zeten30](https://github.com/zeten30)
