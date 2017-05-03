@@ -2,8 +2,13 @@ If you land on this project after visiting the original project, [Shout](https:/
 
 This page only gathers the technical differences between the two projects. It is a summary of the features and improvements added on The Lounge. For a more comprehensive and detailed list, take a look at the [change log](https://github.com/thelounge/lounge/blob/master/CHANGELOG.md).
 
-Here are the additions made to The Lounge v2.1.0 compared to Shout v0.53.0:
+Here are the additions made to The Lounge v2.2.2 compared to Shout v0.53.0:
 
+- In-app help center
+- Debug settings
+- Support of `/away` and `/back`
+- Date separator
+- URLs can contain network connection defaults
 - Display wallops in server window
 - Nick can be changed from the UI
 - Menu can be open with a slideout gesture on mobile
@@ -35,7 +40,7 @@ Here are the additions made to The Lounge v2.1.0 compared to Shout v0.53.0:
 - Favicon changes color with new messages
 - Right-click and dropdown context menus
 - Nice `whois` information
-- Many bug fixes and performance improvements
+- Many bug fixes and performance improvements to the app and the CLI
 - Many minor UI improvements
 - Fully up-to-date dependencies
 - Slightly more up-to-date documentation
