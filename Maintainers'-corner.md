@@ -118,7 +118,7 @@ The counterpart when they leave is simply:
 
 ## Release The Lounge
 
-1. Update the [change log](https://github.com/thelounge/lounge/CHANGELOG.md) using the template provided in its comments.
+1. Update the [CHANGELOG.md](https://github.com/thelounge/lounge/blob/master/CHANGELOG.md) file using the template provided in its comments.
 
 2. Find out what part of the version number to increment (`major`, `minor` or `patch`) by reading the [Semantic Versioning document](http://semver.org/).
 
