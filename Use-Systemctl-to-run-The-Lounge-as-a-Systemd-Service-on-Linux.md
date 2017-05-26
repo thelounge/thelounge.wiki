@@ -4,11 +4,11 @@
 
 REF: https://wiki.debian.org/systemd
 
-In this guide i'm using Debian 8. 
+In this guide I'm using Debian 8. 
 
 For a detailed guide on how To Use Systemctl, visit this link: [How To Use Systemctl to Manage Systemd Services and Units](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 
-1: Create the file: `/lib/systemd/system/thelounge.service`
+1: Create the file: `/etc/systemd/system/thelounge.service`
 
 2: Copy and paste this content in to the new thelounge.service file:
 ```
@@ -37,17 +37,19 @@ If you for some reason want to run on older versions, change `ExecStart=/usr/bin
 
 See release notes: https://github.com/thelounge/lounge/releases/tag/v2.2.2
 
-3: Enable the service with the command: `systemctl enable thelounge.service`
+3: Reload systemd to see the new unit `systemctl daemon-reload`
 
-4: Start the service with the command: `systemctl start thelounge.service`
+4: Enable the service with the command: `systemctl enable thelounge.service`
 
-5: Check if the service is running: `systemctl status -l thelounge`
+5: Start the service with the command: `systemctl start thelounge.service`
+
+6: Check if the service is running: `systemctl status -l thelounge`
 
 If all went well, you should see something like this:
 ```
 root@debian:/# systemctl status -l thelounge
 ● thelounge.service - The Lounge IRC client
-   Loaded: loaded (/lib/systemd/system/thelounge.service; enabled)
+   Loaded: loaded (/etc/systemd/system/thelounge.service; enabled)
    Active: active (running) since ti. 2017-03-14 23:07:35 CET; 34min ago
  Main PID: 13399 (node)
    CGroup: /system.slice/thelounge.service
