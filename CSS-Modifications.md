@@ -203,7 +203,7 @@ Does the same as thinner channel sidebar, but for the users sidebar.
 #chat .sidebar {
     width: 150px
 }
-#chat .chat {
+#chat .channel .chat {
     right: 150px
 }
 ```
