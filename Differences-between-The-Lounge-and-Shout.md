@@ -4,6 +4,9 @@ This page only gathers the technical differences between the two projects. It is
 
 Here are the additions made to The Lounge v2.2.2 compared to Shout v0.53.0:
 
+- Auto-away
+- Support for `/ban`, `/unban`, `/banlist`
+- Massively improved auto-complete for nicknames, colors, channels, commands, and emoji [(gif)](https://user-images.githubusercontent.com/113730/26863276-a565fad8-4b1f-11e7-8aa4-21bb812c2568.gif)
 - In-app help center
 - Debug settings
 - Support of `/away` and `/back`
