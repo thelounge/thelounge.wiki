@@ -22,6 +22,8 @@ location /irc/ {
 
 ## Apache
 
+Enable the necessary modules `a2enmod rewrite`, `a2enmod proxy` and `a2enmod proxy_wstunnel`
+
 ```apache
 RewriteEngine On
 RewriteCond %{REQUEST_URI}  ^/irc/socket.io        [NC]
