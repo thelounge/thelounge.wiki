@@ -119,13 +119,12 @@ into this:
 
 ```css
 /* No nick indent */
+#chat .content {
+        padding-left: 0;
+}
 #chat .messages {
 	display: block;
 	padding: 5px 10px;
-}
-#chat .msg {
-	display: block;
-	padding: 2px 0;
 }
 #chat .msg:last-child {
 	height: auto;
@@ -138,7 +137,14 @@ into this:
 	background: none;
 	border: 0;
 	display: inline;
-	padding: 0;
+}
+#chat .from::after{
+        display:none;
+}
+#chat .from {
+        width: auto;
+        padding-left: 5px;
+        padding-right: 5px;
 }
 #chat .wrap {
 	display: inline;
