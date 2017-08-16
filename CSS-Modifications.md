@@ -19,6 +19,7 @@ This page aims to document a few of the useful tweaks people have come up with s
 1. [Hide unread marker](#hide-unread-marker)
 1. [Hide join/part/quit in specific channel only](#hide-joinpartquit-in-specific-channel-only)
 1. [Hide messages from specific nick](#hide-messages-based-on-nick)
+1. [Change message spacing/density](#change-message-spacingdensity)
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
 ```css
@@ -300,5 +301,15 @@ A temporary way to `/ignore` somebody until it's implemented.
 ```css
 #chat .msg[data-from="username"] {
     display: none;
+}
+```
+
+## Change message spacing/density
+Adjusts the vertical gap between messages. Setting the properties below to `1px` will allow you to fit more messages on the screen at once. `2px` is the default setting. Values of `3px` or higher provide extra separation between messages for potentially better readability.
+```css
+/* Adjust gap between messages */
+#chat .time, #chat .from, #chat .content {
+	padding-top: 2px;
+	padding-bottom: 2px;
 }
 ```
