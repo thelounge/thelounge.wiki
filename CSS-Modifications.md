@@ -2,6 +2,12 @@ As of version 1.3.0 with the addition of [#83](https://github.com/thelounge/loun
 
 This page aims to document a few of the useful tweaks people have come up with so far.
 
+If you end up using a lot of custom CSS (and use The Lounge on multiple devices), you might want to put your rules into a file and include it via custom CSS, so you don't have to enter your rules on every device:
+```css
+/* assuming your file is in the client/themes directory */
+@import url('themes/my-custom-rules.css');
+```
+
 1. [Better CSS box](#better-css-box)
 1. [Change the font](#change-the-font)
 1. [Hide ident and hostmasks](#hide-ident-and-hostmasks)
@@ -20,6 +26,9 @@ This page aims to document a few of the useful tweaks people have come up with s
 1. [Hide join/part/quit in specific channel only](#hide-joinpartquit-in-specific-channel-only)
 1. [Hide messages from specific nick](#hide-messages-based-on-nick)
 1. [Change message spacing/density](#change-message-spacingdensity)
+1. [Hide link previews in a specific channel](#hide-link-previews-in-a-specific-channel)
+1. [Hide link previews for a specific user](#hide-link-previews-for-a-specific-user)
+1. [Enlarge images in link previews](#enlarge-images-in-link-previews)
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
 ```css
@@ -311,5 +320,32 @@ Adjusts the vertical gap between messages. Setting the properties below to `1px`
 #chat .time, #chat .from, #chat .content {
 	padding-top: 2px;
 	padding-bottom: 2px;
+}
+```
+
+## Hide link previews in a specific channel
+```css
+div .chan[data-title="#thelounge"] div.preview { 
+	display:none; 
+}
+```
+
+## Hide link previews for a specific user
+Useful for bots that fetch URL titles and post them to the channel, repeating the URL or at least the domain
+```css
+#chat .msg[data-from="Wendy"] div.preview  {
+    display:none;
+}
+```
+
+## Enlarge images in link previews
+```css
+#chat .toggle-content .thumb {
+        max-width: 200px;
+        max-height: 200px;
+}
+/* larger images mean there's more than one line of space for the descriptive text, so it can wrap */
+#chat .toggle-text {
+        white-space: initial;
 }
 ```
