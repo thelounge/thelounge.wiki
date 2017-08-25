@@ -28,7 +28,9 @@ If you end up using a lot of custom CSS (and use The Lounge on multiple devices)
 1. [Change message spacing/density](#change-message-spacingdensity)
 1. [Hide link previews in a specific channel](#hide-link-previews-in-a-specific-channel)
 1. [Hide link previews for a specific user](#hide-link-previews-for-a-specific-user)
+1. [Hide link previews for URLs containing a specific string](#hide-link-previews-for-urls-containing-a-specific-string)
 1. [Enlarge images in link previews](#enlarge-images-in-link-previews)
+
 ## Better CSS box
 The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
 ```css
@@ -334,6 +336,14 @@ div .chan[data-title="#thelounge"] div.preview {
 Useful for bots that fetch URL titles and post them to the channel, repeating the URL or at least the domain
 ```css
 #chat .msg[data-from="Wendy"] div.preview  {
+    display:none;
+}
+```
+
+## Hide link previews for URLs containing a specific string
+You can use github.com, like in this example, but also any other part/substring of a URL.
+```css
+div.preview[data-url*="github.com"] {
     display:none;
 }
 ```
