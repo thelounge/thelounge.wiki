@@ -8,6 +8,7 @@ Here are the additions made to The Lounge v2.3.1 compared to Shout v0.53.0:
 - Massively improved auto-complete for nicknames, colors, channels, commands, and emoji [(gif)](https://user-images.githubusercontent.com/113730/26863276-a565fad8-4b1f-11e7-8aa4-21bb812c2568.gif)
 - In-app help center
 - Debug settings
+- Full-screen thumbnail viewer and support for multiple link embeds per message
 - Support of `/away`, `/back`, `/ban`, `/unban`, `/banlist`
 - Date separator
 - URLs can contain network connection defaults
