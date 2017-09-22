@@ -45,15 +45,7 @@ The default is pretty small (assuming people will resize it in their browser). T
 ## Change the font
 ```css
 /* Change everything's font */
-body,
-#windows .header,
-#windows .header .title,
-#windows .header .button,
-#chat .message,
-#chat .msg,
-#chat .search,
-#form #input,
-#form #submit {
+body {
 	font-family: "Comic Sans Ms";
 }
 ```
