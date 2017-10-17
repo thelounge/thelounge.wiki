@@ -43,7 +43,7 @@ ProxyTimeout 86400
 ## Caddy
 ```
 proxy /irc/ http://127.0.0.1:9000 {
-	proxy_header X-Forwarded-For {remote}
+	header_upstream X-Forwarded-For {remote}
 	without /irc/
 	websocket
 }
