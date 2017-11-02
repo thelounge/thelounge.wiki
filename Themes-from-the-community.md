@@ -6,6 +6,6 @@
 
 - **[Neuron](https://github.com/easymac/lounge-neuron)** by [@easymac](https://github.com/easymac) -- [⏳ ***PR to port to npm***](https://github.com/easymac/lounge-neuron/pull/6)
 - **[Synapse](https://github.com/DanielOaks/lounge-synapse)** by [@DanielOaks](https://github.com/DanielOaks)
-- **[Material](https://github.com/zeten30/lounge-material-theme)** by [@zeten30](https://github.com/zeten30)
+- **[Material](https://github.com/zeten30/lounge-material-theme)** by [@zeten30](https://github.com/zeten30) -- [⏳ ***PR to port to npm***](https://github.com/zeten30/lounge-material-theme/pull/1)
 - **[Light](https://github.com/bews/lounge-light)** by [@bews](https://github.com/bews)
 - **[Mircalike](https://github.com/gummipunkt/thelounge_theme_mircalike)** by [@gummipunkt](https://github.com/gummipunkt)
