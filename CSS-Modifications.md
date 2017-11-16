@@ -301,7 +301,7 @@ Replace #thelounge with channel you want to do this in
 ```
 
 ## Hide all join/part/quit
-Replace #thelounge with channel you want to do this in
+Don't see any more of those pesky join/part/quit messages. Phew.
 ```css
 #chat .condensed-summary{
 	display: none !important;
