@@ -24,6 +24,7 @@ If you end up using a lot of custom CSS (and use The Lounge on multiple devices)
 1. [Transparent number of messages badge](#transparent-number-of-messages-badge)
 1. [Hide unread marker](#hide-unread-marker)
 1. [Hide join/part/quit in specific channel only](#hide-joinpartquit-in-specific-channel-only)
+1. [Hide all join/part/quit](#hide-all-joinpartquit)
 1. [Hide messages from specific nick](#hide-messages-based-on-nick)
 1. [Change message spacing/density](#change-message-spacingdensity)
 1. [Hide link previews in a specific channel](#hide-link-previews-in-a-specific-channel)
@@ -297,6 +298,14 @@ Replace #thelounge with channel you want to do this in
 #chat .chan[data-title="#thelounge"] .msg.quit,
 #chat .chan[data-title="#thelounge"] .msg.part,
 #chat .chan[data-title="#thelounge"] .msg.join { display: none; }
+```
+
+## Hide all join/part/quit
+Replace #thelounge with channel you want to do this in
+```css
+#chat .condensed-summary{
+	display: none !important;
+}
 ```
 
 ## Hide messages based on nick
