@@ -68,3 +68,47 @@ Rocket Loader = off
 Browser Cache TTL = 4 hours
 Disable Apps
 ```
+
+## HTTPS with Redbird and LetsEncypt
+
+Lounge has 2 problems with HTTPS. 
+1) Lounge wont redirect http to https, mydomain.com will result "not found" page.
+2) Lounge cant change certs when they expire, requires reboot to accept new certs.
+
+Redbird fixes those problems. Your host must listen HTTP port(80) and HTTPS port(443). If you use home router, you need to open and foward to your lounge machine. On linux, first 1024 ports require root privileges to open. Good practice is to foward port 80 to 8080 and 443 to 8443. Run lounge HTTPS disabled, on port 9000. Test if it runs correctly on LAN.
+
+Install redbird.
+```
+npm install redbird
+```
+make a proxy.js file 
+
+```
+var redbird = require('redbird')({
+    port: 8080, // Port to listen HTTP connections
+    letsencrypt: {
+        path: __dirname + '/certs/', //certs will be saved, updated and archived there
+        port: 9999 // Port for letsencrypt challenges, use if default port 3000 is not available
+    },
+    ssl: {
+		port: 8443, //Port to listen HTTPS connections
+		redirectPort : 443,// required to redirect https://mydomain.com instead of https://mydomain.com:8443
+	}
+
+});
+
+redbird.register('domain.com', 'http://192.168.1.2:9000', {
+    // Use LAN ip address, 127.0.0.1 can be invalid address
+    ssl: {
+        letsencrypt: {
+            email: 'mail@domain.com', // must be a host with MX record, good to use valid email address
+            production: true, // WARNING: Only use very first time running redbird and on production
+        }      
+    }
+});
+
+```
+run it with 'node proxy.js'
+If all went well, you can see lounge when you type domain.com on browser.
+
+If you got some problems, change 'production: false' when you do next test. Certs are cached and it should use generated certs on next runs, but if it fails to generate correct certs, you need to use 'production: true' to generate them. If you got some invalid certs, there should be certs directory where you run the 'node proxy.js' script and inside you should delete your domain certs AND certs in archive directory. After that, redbird should generate new certs. 
