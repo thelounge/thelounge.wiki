@@ -69,10 +69,10 @@ Removes the `(~ident@irc.example.com)` part from join/part/quit actions, until w
 
 ```css
 /* <Nick> */
-.messages .user:before {
+.messages .from .user:before {
 	content: "<";
 }
-.messages .user:after {
+.messages .from .user:after {
 	content: ">";
 }
 ```
