@@ -1,3 +1,5 @@
+# Disclaimer: The below guide is based on debian, other distributions might work differently
+
 ### Use Systemctl to run The Lounge as a Systemd Service on Linux
 
 > systemd is a system and service manager for Linux. systemd is compatible with SysV and LSB init scripts. It can work as a drop-in replacement for sysvinit. Systemd
