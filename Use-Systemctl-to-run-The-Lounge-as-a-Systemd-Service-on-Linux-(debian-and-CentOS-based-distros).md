@@ -1,4 +1,4 @@
-# Disclaimer: The below guide is based on debian, other distributions might work differently
+# Disclaimer: The below guide is based on debian and CentOS, other distributions might work differently.
 
 ### Use Systemctl to run The Lounge as a Systemd Service on Linux
 
@@ -6,11 +6,13 @@
 
 REF: https://wiki.debian.org/systemd
 
-In this guide I'm using Debian 8. 
+In this guide I'm using Debian 8 and Centos 7. 
 
 For a detailed guide on how To Use Systemctl, visit this link: [How To Use Systemctl to Manage Systemd Services and Units](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 
-1: Create the file: `/etc/systemd/system/thelounge.service`
+1: 
+* For debian -> Create the file: `/etc/systemd/system/thelounge.service`
+* For CentOS -> Create the file: `/usr/lib/systemd/system/thelounge.service`  
 
 2: Copy and paste this content in to the new thelounge.service file:
 ```
