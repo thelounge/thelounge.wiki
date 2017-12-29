@@ -5,6 +5,6 @@
 🎉 We do have [proper theme management](https://thelounge.github.io/docs/plugins/themes.html) now, so use that instead. This list is going to be here until the remaining themes are ported to be npm packages.
 
 - **[Neuron](https://github.com/easymac/lounge-neuron)** by [@easymac](https://github.com/easymac) -- [⏳ ***PR to port to npm***](https://github.com/easymac/lounge-neuron/pull/6)
-- **[Light](https://github.com/bews/lounge-light)** by [@bews](https://github.com/bews)
+- **[Light](https://github.com/bews/lounge-light)** by [@bews](https://github.com/bews) -- [⏳ ***PR to port to npm***](https://github.com/bews/lounge-light/pull/1)
 - **[Mircalike](https://github.com/gummipunkt/thelounge_theme_mircalike)** by [@gummipunkt](https://github.com/gummipunkt)
 - *Do not add themes to this list anymore.*
