@@ -8,7 +8,7 @@ You must also enable `reverseProxy` option to use the correct header passed from
 Here is a configuration for nginx as a reverse proxy for _The Lounge_:
 
 ```nginx
-location /irc/ {
+location ^~ /irc/ {
 	proxy_pass http://127.0.0.1:9000/;
 	proxy_http_version 1.1;
 	proxy_set_header Connection "upgrade";
