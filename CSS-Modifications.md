@@ -8,23 +8,22 @@ If you end up using a lot of custom CSS (and use The Lounge on multiple devices)
 @import url('themes/my-custom-rules.css');
 ```
 
-1. [Better CSS box](#better-css-box)
+1. [Bigger CSS box](#bigger-custom-css-field)
 1. [Change the font](#change-the-font)
 1. [Hide ident and hostmasks](#hide-ident-and-hostmasks)
-1. [Display nicks as `<Nick>`](#display-nicks-as-nick)
+1. [Wrap nicks with chevrons](#wrap-nicks-with-chevrons)
 1. [Compact sidebar](#compact-sidebar)
-1. [No nick indent](#no-nick-indent)
+1. [No nick indentation](#no-nick-indentation)
 1. [Last join/part/quit only](#last-joinpartquit-only)
-1. [Hide the sidebar close button](#hide-the-sidebar-close-button)
+1. [Hide the sidebar close buttons](#hide-the-sidebar-close-buttons)
 1. [Thinner channel sidebar](#thinner-channel-sidebar)
-1. [Thinner user sidebar](#thinner-user-sidebar)
-1. [Disable all colors](#disable-all-colors)
-1. [Hide user label](#hide-user-label)
-1. [Change self-message color](#change-self-message-color)
+1. [Thinner user list](#thinner-user-list)
+1. [Disable styling in messages](#disable-styling-in-messages)
+1. [Hide nick in message input](#hide-nick-in-message-input)
+1. [Change the color of your own messages](#change-the-color-of-your-own-messages)
 1. [Transparent number of messages badge](#transparent-number-of-messages-badge)
 1. [Hide unread marker](#hide-unread-marker)
 1. [Hide join/part/quit in specific channel only](#hide-joinpartquit-in-specific-channel-only)
-1. [Hide all join/part/quit](#hide-all-joinpartquit)
 1. [Hide messages from specific nick](#hide-messages-based-on-nick)
 1. [Change message spacing/density](#change-message-spacingdensity)
 1. [Hide link previews in a specific channel](#hide-link-previews-in-a-specific-channel)
@@ -32,82 +31,71 @@ If you end up using a lot of custom CSS (and use The Lounge on multiple devices)
 1. [Hide link previews for URLs containing a specific string](#hide-link-previews-for-urls-containing-a-specific-string)
 1. [Enlarge images in link previews](#enlarge-images-in-link-previews)
 
-## Better CSS box
-The default is pretty small (assuming people will resize it in their browser). This makes it longer by default and sets it to monospace font for better code display
+### Bigger custom CSS field
+
 ```css
-/* Better CSS box */
 #user-specified-css-input {
-	font-family: monospace;
 	height: 400px;
 }
 ```
 
+### Change the font
 
-## Change the font
 ```css
-/* Change everything's font */
 body {
-	font-family: "Comic Sans Ms";
+	font-family: "Comic Sans MS";
 }
 ```
 
+### Hide ident and hostmasks
 
-## Hide ident and hostmasks
-Removes the `(~ident@irc.example.com)` part from join/part/quit actions, until we redo the settings page to support that option natively.
+Removes the `(~ident@irc.example.com)` part from join/part/quit actions.
+
 ```css
 #chat .hostmask {
 	display: none;
 }
 ```
 
+### Wrap nicks with chevrons
 
-## Display nicks as `<Nick>`
+This will add &lt; and &gt; around sender's nicks, in the following format:
 
 ```
-0:00 <Nick> Hello!
+<nick> Hello!
 ```
 
 ```css
-/* <Nick> */
 .messages .from .user:before {
+	opacity: 0.5;
 	content: "<";
 }
 .messages .from .user:after {
+	opacity: 0.5;
 	content: ">";
 }
 ```
 
+### Compact sidebar
 
-## Compact sidebar
-This modification makes the sidebar appear more compact, which helps displaying more channels for people on a lot of networks/channels.
+This makes the sidebar compact to display more networks/channels on the screen.
+
 ```css
-/* Compact sidebar */
 #sidebar .networks {
-	padding: 6px 2px 6px 30px;
+	padding: 10px 0;
 }
+
 #sidebar .network {
 	margin-bottom: 10px;
 }
+
 #sidebar .chan {
-	margin-right: 20px;
-	padding: 2px 5px 4px 5px;
-	width: auto;
-	border-bottom: #3c485c 1px solid;
-}
-#sidebar .chan:before {
-	display: none;
-}
-#sidebar .chan .badge {
-	margin-top: -1px;
-	right: 5px !important;
-}
-#sidebar .chan .close {
-	top: 2px; right: -5px;
+	padding: 5px 15px;
 }
 ```
 
+### No nick indentation
 
-## No nick indent
 Always displays the chat window in the mobile form. It prevents messages from being aligned to the same column and instead displays messages right by the nick. Turns this:
 
 ```
@@ -123,7 +111,6 @@ into this:
 ```
 
 ```css
-/* No nick indent */
 #chat .content {
         padding-left: 0;
 }
@@ -156,8 +143,8 @@ into this:
 }
 ```
 
+### Last join/part/quit only
 
-## Last join/part/quit only
 This one is a bit strange. It hides all join, part and quit events from the chat log except if it is the last message of the channel. Its use is pretty limited, but it gives the possibility to see those events on big channels without having the window filled with them. Appears to work best on mildly active channels.
 ```css
 /* Only show last join/part/quit messages */
@@ -180,18 +167,22 @@ This one is a bit strange. It hides all join, part and quit events from the chat
 }
 ```
 
-## Hide the sidebar close button
-Don't you just hate having that close button on the active channel? So do I. Here's how you get rid of it.
+### Hide the sidebar close buttons
+
+The <kbd>&times;</kbd> buttons that appear in the channel list on the currently
+active channel can sometimes be clicked by accident. This snippet removes it, so
+that the only way to leave a channel is by clicking "Leave" in the context menu.
+
 ```css
-.close {
-	display:none;
+#sidebar button.close {
+	display: none;
 }
 ```
 
-## Thinner channel sidebar
+### Thinner channel sidebar
+
 A nice addition to the compact sidebar, this also makes it thinner.
 ```css
-/*Thinner sidebar*/
 #sidebar,
 #footer,
 .tse-scroll-content {
@@ -207,10 +198,9 @@ A nice addition to the compact sidebar, this also makes it thinner.
 }
 ```
 
-## Thinner user sidebar
-Does the same as thinner channel sidebar, but for the users sidebar.
+### Thinner user list
+
 ```css
-/*Thinner user sidebar*/
 #chat .sidebar {
     width: 150px
 }
@@ -219,137 +209,117 @@ Does the same as thinner channel sidebar, but for the users sidebar.
 }
 ```
 
-## Disable all colors
-Doesn't show IRC colors anywhere.
+### Disable styling in messages
+
+This removes all colors, boldness, italics, underline, strikethrough, and
+monospace font styles that can be embedded in the messages themselves.
 
 ```css
-/* No colors */
-#chat .irc-fg1,
-#chat .irc-fg2,
-#chat .irc-fg3,
-#chat .irc-fg4,
-#chat .irc-fg5,
-#chat .irc-fg6,
-#chat .irc-fg7,
-#chat .irc-fg8,
-#chat .irc-fg9,
-#chat .irc-fg10,
-#chat .irc-fg11,
-#chat .irc-fg12,
-#chat .irc-fg13,
-#chat .irc-fg14,
-#chat .irc-fg15,
-#chat .irc-bg1,
-#chat .irc-bg2,
-#chat .irc-bg3,
-#chat .irc-bg4,
-#chat .irc-bg5,
-#chat .irc-bg6,
-#chat .irc-bg7,
-#chat .irc-bg8,
-#chat .irc-bg9,
-#chat .irc-bg10,
-#chat .irc-bg11,
-#chat .irc-bg12,
-#chat .irc-bg13,
-#chat .irc-bg14,
-#chat .irc-bg15 {
-	color: inherit !important;
-	background: transparent;
+#chat .text > span[class|="irc"] {
+	color: inherit;
+	background-color: inherit;
+	font-weight: inherit;
+	font-style: inherit;
+	font-family: inherit;
+	text-decoration: inherit;
 }
 ```
 
-## Hide user label
+### Hide nick in message input
+
 ```css
-/* Hide user label in user input */
 #nick {
-    display: none;
-}
-
-#form #input {
-    padding-left: 10px !important;
+	display: none;
 }
 ```
 
-## Change self-message color
+### Change the color of your own messages
+
 ```css
 #chat .self .text {
-    color: white;
+	color: rebeccapurple;
 }
 ```
 
-## Transparent number of messages badge
+### Transparent number of messages badge
 ```css
 #sidebar .badge {
-    opacity: 0.8;
+	opacity: 0.8;
 }
 ```
 
-## Hide unread marker
+### Hide unread marker
+
 ```css
 .unread-marker {
-    display: none;
+	display: none;
 }
 ```
 
-## Hide join/part/quit in specific channel only
+### Hide join/part/quit in specific channel only
+
 Replace #thelounge with channel you want to do this in
+
 ```css
 #chat .chan[data-title="#thelounge"] .msg.quit,
 #chat .chan[data-title="#thelounge"] .msg.part,
 #chat .chan[data-title="#thelounge"] .msg.join { display: none; }
 ```
 
-## Hide all join/part/quit
-Don't see any more of those pesky join/part/quit messages. Phew.
-```css
-#chat .condensed-summary{
-	display: none !important;
-}
-```
+### Hide messages based on nick
 
-## Hide messages based on nick
-A temporary way to `/ignore` somebody until it's implemented.
+A temporary way to `/ignore` somebody until it is implemented in The Lounge.
+
 ```css
 #chat .msg[data-from="username"] {
-    display: none;
+	display: none;
 }
 ```
 
-## Change message spacing/density
-Adjusts the vertical gap between messages. Setting the properties below to `1px` will allow you to fit more messages on the screen at once. `2px` is the default setting. Values of `3px` or higher provide extra separation between messages for potentially better readability.
+Note that you will still be notified if this user mentioned your name, and messages from them will still increment the unread message counter.
+
+### Change message spacing/density
+
+This adjusts the vertical gap between messages. `2px` is the default spacing,
+lower values will increase the density, higher values will improve readability.
+
 ```css
-/* Adjust gap between messages */
-#chat .time, #chat .from, #chat .content {
+#chat .time,
+#chat .from,
+#chat .content {
 	padding-top: 2px;
 	padding-bottom: 2px;
 }
-```
 
-## Hide link previews in a specific channel
+### Hide link previews in a specific channel
+
 ```css
 div .chan[data-title="#thelounge"] div.preview { 
 	display:none; 
 }
 ```
 
-## Hide link previews for a specific user
-Useful for bots that fetch URL titles and post them to the channel, repeating the URL or at least the domain
+### Hide link previews for a specific user
+
+This is useful to silence bots that automatically fetch URL previews, already 
+being fetched by The Lounge's built-in preview mechanism.
+
 ```css
-#chat .msg[data-from="Wendy"] div.preview  {
-    display:none;
+#chat .msg[data-from="MyBot"] div.preview  {
+	display: none;
 }
 ```
 
-## Hide link previews for URLs containing a specific string
-You can use github.com, like in this example, but also any other part/substring of a URL.
+### Hide link previews for URLs containing a specific string
+
 ```css
 div.preview[data-url*="github.com"] {
     display:none;
 }
 ```
 
-## Enlarge images in link previews
+### Enlarge images in link previews
+
 ```css
 #chat .toggle-content .thumb {
         max-width: 200px;
