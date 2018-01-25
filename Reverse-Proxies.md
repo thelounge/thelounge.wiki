@@ -26,6 +26,7 @@ Enable the necessary modules `a2enmod rewrite`, `a2enmod proxy` and `a2enmod pro
 
 ```apache
 RewriteEngine On
+RewriteRule ^/irc$ /irc/ [R]
 RewriteCond %{REQUEST_URI}  ^/irc/socket.io        [NC]
 RewriteCond %{QUERY_STRING} transport=websocket    [NC]
 RewriteRule /irc/(.*)           ws://127.0.0.1:9000/$1 [P,L]
