@@ -29,6 +29,7 @@ If you end up using a lot of custom CSS (and use The Lounge on multiple devices)
 1. [Hide link previews in a specific channel](#hide-link-previews-in-a-specific-channel)
 1. [Hide link previews for a specific user](#hide-link-previews-for-a-specific-user)
 1. [Hide link previews for URLs containing a specific string](#hide-link-previews-for-urls-containing-a-specific-string)
+1. [Hide previews by default for a specific user](#hide-link-previews-by-default-for-a-specific-user)
 1. [Enlarge images in link previews](#enlarge-images-in-link-previews)
 
 ### Bigger custom CSS field
@@ -315,6 +316,30 @@ being fetched by The Lounge's built-in preview mechanism.
 ```css
 div.preview[data-url*="github.com"] {
     display:none;
+}
+```
+
+### Hide link previews by default for a specific user
+
+Doesn't fully disable the preview but hides it by default (even when you have auto show enabled) while still allowing to show it manually.  
+This is useful to silence bots that automatically fetch URL previews, already 
+being fetched by The Lounge's built-in preview mechanism, while still allowing to view the preview in case it contains more info.
+
+```css
+#chat .msg[data-from="Wendy"] .toggle-button {
+	transform: rotate(90deg);
+}
+
+#chat .msg[data-from="Wendy"] .toggle-button.opened {
+	transform: rotate(0deg);
+}
+
+#chat .msg[data-from="Wendy"] .toggle-content {
+    display: inline-flex !important;
+}
+
+#chat .msg[data-from="Wendy"] .toggle-content.show {
+    display: none !important;
 }
 ```
 
