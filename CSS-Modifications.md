@@ -31,6 +31,7 @@ If you end up using a lot of custom CSS (and use The Lounge on multiple devices)
 1. [Hide link previews for URLs containing a specific string](#hide-link-previews-for-urls-containing-a-specific-string)
 1. [Hide previews by default for a specific user](#hide-link-previews-by-default-for-a-specific-user)
 1. [Enlarge images in link previews](#enlarge-images-in-link-previews)
+1. [Add Nicknames to IRC Names](#add-nicknames-to-irc-names)
 
 ### Bigger custom CSS field
 
@@ -353,5 +354,13 @@ being fetched by The Lounge's built-in preview mechanism, while still allowing t
 /* larger images mean there's more than one line of space for the descriptive text, so it can wrap */
 #chat .toggle-text {
         white-space: initial;
+}
+```
+
+### Add nicknames to IRC names
+
+```css
+span.user[data-name="BadIRCName"]::before {
+    content: "(GoodIRCNickname) ";
 }
 ```
