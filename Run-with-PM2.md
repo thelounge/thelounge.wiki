@@ -15,7 +15,7 @@ If you're running Lounge from source (as it doesn't create an executable),
 type the following inside the git cloned folder, after all the installation
 procedure being completed
 ```
-pm2 start node -- app.js
+pm2 start node -- index start
 ```
 
 If you want to start even with the host restart then do this.
