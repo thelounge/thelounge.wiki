@@ -11,6 +11,13 @@ start Lounge with PM2
 sudo pm2 start /usr/local/bin/lounge -- start
 ```
 
+If you're running Lounge from source (as it doesn't create an executable),
+type the following inside the git cloned folder, after all the installation
+procedure being completed
+```
+pm2 start node -- app.js
+```
+
 If you want to start even with the host restart then do this.
 
 ```
