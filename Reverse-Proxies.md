@@ -20,6 +20,16 @@ location ^~ /irc/ {
 }
 ```
 
+If you don't have GZIP compression already configured in nginx, add this configuration to compress proxied files:
+```nginx
+gzip on;
+gzip_vary on;
+gzip_proxied any;
+gzip_comp_level 5;
+gzip_min_length 1000;
+gzip_types application/javascript image/svg+xml text/css text/plain;
+```
+
 ## Apache
 
 Enable the necessary modules `a2enmod rewrite`, `a2enmod proxy` and `a2enmod proxy_wstunnel`
