@@ -292,6 +292,7 @@ lower values will increase the density, higher values will improve readability.
 	padding-top: 2px;
 	padding-bottom: 2px;
 }
+```
 
 ### Hide link previews in a specific channel
 
