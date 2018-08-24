@@ -2,6 +2,7 @@ Canonical deployment method is [in the documentation](https://thelounge.github.i
 
 - [OpenShift Online recipe](https://github.com/pacbard/openshift-thelounge) for the Lounge.
 - [Ansible role using Supervisor to keep The Lounge running](https://github.com/astorije/ansible-lounge)
+- [Automated Install via PlexGuide - Ansible & Docker](https://github.com/thelounge/thelounge/wiki/Install-TheLounge-via-PlexGuide-(Ubuntu))
 - [Bytesized Hosting](https://bytesized-hosting.com/) has an app for The Lounge.
 - [The Lounge on Docker Hub](https://hub.docker.com/r/thelounge/lounge/) `docker pull thelounge/lounge` 
 - [ArchLinux AUR package](https://aur.archlinux.org/packages/thelounge/)
