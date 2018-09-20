@@ -6,10 +6,8 @@ This page provides our contributors with a broad overview of how we operate, and
 1. [Test a PR locally](#test-a-pr-locally)
 1. [Labels](#labels)
 1. [IRC channel](#irc-channel)
-  1. [Manage privileges](#manage-privileges)
-  1. [Change the topic](#change-the-topic)
-1. [Release The Lounge](#release-the-lounge)
-1. [Protected Branches](#protected-branches)
+    1. [Manage privileges](#manage-privileges)
+1. [Releasing The Lounge](#releasing-the-lounge)
 
 ## Maintainers and responsibilities
 
@@ -48,15 +46,12 @@ Project maintainers may also give a :-1: if they have very strong concerns about
 Assuming you do not have something already running on port 9000, it's as easy as running the following:
 
 ```sh
-git fetch origin pull/ID/head # Replace ID with the actual PR ID
-git checkout FETCH_HEAD
-npm install && npm test
-npm start
+./scripts/run-pr.sh <ID> # Replace <ID> with the actual PR ID
 ```
 
 Do not forget to switch back to the `master` branch afterwards.
 
-More details on the [GitHub Help](https://help.github.com/articles/checking-out-pull-requests-locally/).
+More details on the [GitHub Help](https://help.github.com/articles/checking-out-pull-requests-locally/) and [the `run-pr.sh` script](https://github.com/thelounge/thelounge/blob/master/scripts/run-pr.sh).
 
 ## Labels
 
@@ -110,41 +105,30 @@ The counterpart when they leave is simply:
 /msg ChanServ flags #thelounge <nickname> -oV
 ```
 
-### Change the topic
+## Releasing The Lounge
 
-```
-/msg ChanServ topic #thelounge <topic>
-```
+1. Find out what part of the version number to increment (`major`, `minor` or `patch`) by reading the [Semantic Versioning document](http://semver.org/).
 
-## Release The Lounge
+1. In a terminal, make sure you are on `master` and completely up-to-date with the remote server. To be safe, install dependencies (`yarn install`) and run tests/linting locally (`yarn test`).
 
-1. Update the [CHANGELOG.md](https://github.com/thelounge/lounge/blob/master/CHANGELOG.md) file using the template provided in its comments.
+1. Update the [CHANGELOG.md](https://github.com/thelounge/lounge/blob/master/CHANGELOG.md) file using the generator: `node scripts/changelog (major|minor|patch|vX.Y.Z-(pre|rc).N)`
+    1. If this is a stable release, you will have to spend a lot of time curating the file before committing it.
+    1. If this is a pre-release / RC, simply run the `git commit` command prompted.
 
-2. Find out what part of the version number to increment (`major`, `minor` or `patch`) by reading the [Semantic Versioning document](http://semver.org/).
+1. Bump the version in the `package.json` file, commit it, and create a tag for it, using: `npm version (major|minor|patch|vX.Y.Z-pre.N)`
 
-3. In a terminal, make sure you are on `master` and completely up-to-date with the remote server, then run:
-  ```sh
-npm version (major|minor|patch|vX.Y.Z-pre.N) # Updates the version in the `package.json` file, commits it and creates a tag for it.
-git push --follow-tags                       # Pushes the commit and the tag to the remote server.
-```
-  **Do not blindly push all tags with `git push --tags`.** `--follow-tags` will not push *all* the local tags, only the one referenced by commits which are pushed with the git push.
+1. Push both commits and the tag to GitHub: `git push --follow-tags`
+  **Do not use `git push --tags`.**
 
-4. Go to the [release list](https://github.com/thelounge/lounge/releases), click on the new tag, then on "Edit tag", and copy/paste the change log entry to the new release title and description.
+1. Go to the [release list](https://github.com/thelounge/lounge/releases), click on the new tag, then on "Edit tag", and copy/paste the change log entry to the new release title and description, optionally mark it as a pre-release.
 
-5. That's all! After pushing the tag, Travis CI will build and, if successful, publish it to the [npm package](https://www.npmjs.com/package/thelounge).
+1. After pushing the tag, Travis CI will build and, if successful, publish it to the [npm package](https://www.npmjs.com/package/thelounge). It will also set the correct [npm distribution tag](https://docs.npmjs.com/cli/dist-tag).
 
-6. (Optional) If publishing a prerelease, set `npm dist-tag add thelounge@vX.Y.Z-pre.N next` and `npm dist-tag add thelounge@vPRE.VIO.US latest` **Improve this step**
+1. In `#thelounge` on Freenode, update the version number in channel topic using `/cs topic #thelounge <topic>`
+
+1. In the [Debian/Ubuntu package repository](https://github.com/thelounge/thelounge-deb):
+    1. Update [the corresponding `version` field](https://github.com/thelounge/thelounge-deb/blob/master/debian/control#L2)
+    1. [Create a tag](https://github.com/thelounge/thelounge-deb/releases/new) with a name and title matching the full version (e.g. `v1.2.3-rc.4`).
+    1. Travis CI will build and, if successful, upload a `.deb` file to both releases made in both repositories.
 
 Don't forget to thank the PR authors in a commit comment!
-
-## Protected branches
-
-`master` is a protected branch on all repositories of the organization: force pushing is disabled and they cannot be deleted.<br>
-[More details here](https://help.github.com/articles/about-protected-branches/).
-
-For management purposes, here are the repositories where protecting `master` has been enabled:
-
-- [x] [thelounge/docker-lounge](https://github.com/thelounge/docker-lounge)
-- [x] [thelounge/lounge](https://github.com/thelounge/lounge)
-- [x] [thelounge/lounge-bot](https://github.com/thelounge/lounge-bot)
-- [x] [thelounge/thelounge.github.io](https://github.com/thelounge/thelounge.github.io)
