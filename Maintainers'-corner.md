@@ -4,7 +4,6 @@ This page provides our contributors with a broad overview of how we operate, and
 1. [Maintainers and responsibilities](#maintainers-and-responsibilities)
 1. [Review process](#review-process)
 1. [Test a PR locally](#test-a-pr-locally)
-1. [Labels](#labels)
 1. [IRC channel](#irc-channel)
     1. [Manage privileges](#manage-privileges)
 1. [Releasing The Lounge](#releasing-the-lounge)
@@ -52,32 +51,6 @@ Assuming you do not have something already running on port 9000, it's as easy as
 Do not forget to switch back to the `master` branch afterwards.
 
 More details on the [GitHub Help](https://help.github.com/articles/checking-out-pull-requests-locally/) and [the `run-pr.sh` script](https://github.com/thelounge/thelounge/blob/master/scripts/run-pr.sh).
-
-## Labels
-
-When someone opens an [issue](https://github.com/thelounge/lounge/issues) or send us
-a [PR](https://github.com/thelounge/lounge/pulls), it should be given the right set of labels.
-
-Most of them will either be given `bug` or `enhancement` and but here are more details about all of them:
-
-- `bug`: Issues that report and PRs that solve any defects that cause
-  unexpected behaviors.
-- `documentation`: Tickets that mention a lack of documentation, suggest their
-  improvement, or PRs that address these.
-- `duplicate`: Tickets already solved in the past or already open. Such
-  tickets should always link to the previous one on the subject.
-- `enhancement`: Tickets that describe a desired feature or PRs that add them
-  to the project.
-- `help wanted`: Tickets that we would like the community to help us with, by
-  either answering questions or send us PRs.
-- `invalid`: Issues that appear to not be a bug with the project itself.
-- `priority`: Tickets that the core team deemed critical and PRs that the core
-  team should look at before others.
-- `question`: Tickets that are actually support cases.
-- `security`: Tickets that describe a security concern or PRs that must be
-  reviewed with extra care regarding security.
-- `wontfix`: Tickets that, after discussion and explanation, will not be fixed
-  or implemented.
 
 ## IRC channel
 
