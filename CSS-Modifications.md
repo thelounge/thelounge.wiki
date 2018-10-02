@@ -32,6 +32,7 @@ If you end up using a lot of custom CSS (and use The Lounge on multiple devices)
 1. [Hide previews by default for a specific user](#hide-link-previews-by-default-for-a-specific-user)
 1. [Enlarge images in link previews](#enlarge-images-in-link-previews)
 1. [Add Nicknames to IRC Names](#add-nicknames-to-irc-names)
+1. [Hide the sidebar logo](#hide-the-sidebar-logo)
 
 ### Bigger custom CSS field
 
@@ -363,5 +364,13 @@ being fetched by The Lounge's built-in preview mechanism, while still allowing t
 ```css
 span.user[data-name="BadIRCName"]::before {
     content: "(GoodIRCNickname) ";
+}
+```
+
+### Hide the sidebar logo
+
+```css
+#sidebar .logo-container {
+	display: none;
 }
 ```
