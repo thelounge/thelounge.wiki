@@ -37,7 +37,7 @@ Remember to change user and group.
 
 **## NOTE: This will only work as of version 2.2.2**
 
-If you for some reason want to run on older versions, change `ExecStart=/usr/bin/lounge start` to `ExecStart=/usr/bin/lounge`
+If you for some reason want to run on older versions, change `ExecStart=/usr/bin/thelounge start` to `ExecStart=/usr/bin/lounge`
 
 See release notes: https://github.com/thelounge/lounge/releases/tag/v2.2.2
 
