@@ -51,6 +51,24 @@ ProxyPreserveHost on
 ProxyTimeout 86400
 ```
 
+This makes _The Lounge_ available under https://thelounge.yourdomain.net/ (for **Apache only**)
+```apache
+RewriteEngine On
+RewriteRule ^$ / [R]
+RewriteCond %{REQUEST_URI}  ^/socket.io        [NC]
+RewriteCond %{QUERY_STRING} transport=websocket    [NC]
+RewriteRule (.*)           ws://127.0.0.1:9000/$1 [P,L]
+
+ProxyVia On
+ProxyRequests Off
+ProxyPass / http://127.0.0.1:9000/
+ProxyPassReverse / http://127.0.0.1:9000/
+ProxyPreserveHost on
+
+# by default apache times out connections in one minute
+ProxyTimeout 86400
+```
+
 ## Caddy
 ```
 proxy /irc/ http://127.0.0.1:9000 {
