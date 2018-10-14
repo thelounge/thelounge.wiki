@@ -33,6 +33,27 @@ StartLimitBurst=3
 [Install]
 WantedBy=default.target
 ```
+**Note for Ubuntu 18.04 LTS users installing TheLounge with `yarn global add thelounge`**
+When installing Thelounge this way, TheLounge binary is placed in `/usr/local/bin/` instead `/usr/bin/` so you need to make your systemd script like this
+```
+[Unit]
+Description=The Lounge IRC client
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/thelounge start
+User=USER
+Group=GROUP
+Restart=on-failure
+RestartSec=5
+StartLimitInterval=60s
+StartLimitBurst=3
+
+[Install]
+WantedBy=multi-user.target
+```
 Remember to change user and group.
 
 **## NOTE: This will only work as of version 2.2.2**
