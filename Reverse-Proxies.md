@@ -91,12 +91,10 @@ backend thelounge
 ```
 
 ## Cloudflare
-Following page rules need to be added if you wish to use Cloudflare DNS for The Lounge:
-```
-Rocket Loader = off
-Browser Cache TTL = 4 hours
-Disable Apps
-```
+Following [page rules](https://support.cloudflare.com/hc/en-us/articles/218411427) need to be set if you wish to use Cloudflare for The Lounge:
+
+* `Rocket Loader` set to `Off`
+* `Disable Apps`
 
 ## HTTPS with Redbird and LetsEncypt
 
