@@ -1,11 +1,10 @@
-This makes _The Lounge_ available under https://yourdomain.net/irc/.  
 Your installation of _The Lounge_ must be configured to bind to host `127.0.0.1`, port `9000`
 
 You must also enable `reverseProxy` option to use the correct header passed from the front end server using the `X-Forwarded-For` header.
 
 ## nginx
 
-Here is a configuration for nginx as a reverse proxy for _The Lounge_:
+This makes _The Lounge_ available under https://yourdomain.net/irc/:
 
 ```nginx
 location ^~ /irc/ {
@@ -32,7 +31,9 @@ gzip_types application/javascript image/svg+xml text/css text/plain;
 
 ## Apache
 
-Enable the necessary modules `a2enmod rewrite`, `a2enmod proxy`, `a2enmod proxy_http` and `a2enmod proxy_wstunnel`
+First, enable the necessary modules `a2enmod rewrite`, `a2enmod proxy`, `a2enmod proxy_http` and `a2enmod proxy_wstunnel`.
+
+This makes _The Lounge_ available under https://yourdomain.net/irc/:
 
 ```apache
 RewriteEngine On
@@ -51,7 +52,8 @@ ProxyPreserveHost on
 ProxyTimeout 86400
 ```
 
-This makes _The Lounge_ available under https://thelounge.yourdomain.net/ (for **Apache only**)
+This makes _The Lounge_ available under https://thelounge.yourdomain.net/:
+
 ```apache
 RewriteEngine On
 RewriteRule ^$ / [R]
@@ -70,6 +72,7 @@ ProxyTimeout 86400
 ```
 
 ## Caddy
+This makes _The Lounge_ available under https://yourdomain.net/irc/:
 ```
 proxy /irc/ http://127.0.0.1:9000 {
 	header_upstream X-Forwarded-For {remote}
@@ -79,7 +82,7 @@ proxy /irc/ http://127.0.0.1:9000 {
 ```
 
 ## Haproxy
-This makes _The Lounge_ available under https://thelounge.yourdomain.net.
+This makes _The Lounge_ available under https://thelounge.yourdomain.net/:
 ```
 frontend  main
     bind *:1000
