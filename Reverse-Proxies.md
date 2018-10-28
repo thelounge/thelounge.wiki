@@ -32,7 +32,7 @@ gzip_types application/javascript image/svg+xml text/css text/plain;
 
 ## Apache
 
-Enable the necessary modules `a2enmod rewrite`, `a2enmod proxy` and `a2enmod proxy_wstunnel`
+Enable the necessary modules `a2enmod rewrite`, `a2enmod proxy`, `a2enmod proxy_http` and `a2enmod proxy_wstunnel`
 
 ```apache
 RewriteEngine On
