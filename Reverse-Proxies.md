@@ -139,3 +139,24 @@ run it with 'node proxy.js'
 If all went well, you can see lounge when you type domain.com on browser.
 
 If you got some problems, change 'production: false' when you do next test. Certs are cached and it should use generated certs on next runs, but if it fails to generate correct certs, you need to use 'production: true' to generate them. If you got some invalid certs, there should be certs directory where you run the 'node proxy.js' script and inside you should delete your domain certs AND certs in archive directory. After that, redbird should generate new certs. 
+
+## Microsoft IIS with URL Rewrite
+Create a virtual directory in IIS called `irc`. Within that virtual directory, create a web.config file with the following content:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <directoryBrowse enabled="false" />
+        <rewrite>
+            <rules>
+                <rule name="IRC Inbound Rule" stopProcessing="true">
+                    <match url="(.*)" />
+                    <action type="Rewrite" url="http://127.0.0.1:9000/{R:1}" />
+                </rule>
+            </rules>
+        </rewrite>
+    </system.webServer>
+</configuration>
+```
+You can access The Lounge via http://yourdomain.net/irc/.
