@@ -7,4 +7,4 @@
 - **[Neuron](https://github.com/easymac/lounge-neuron)** by [@easymac](https://github.com/easymac) -- [⏳ ***PR to port to npm***](https://github.com/easymac/lounge-neuron/pull/6)
 - **[Light](https://github.com/bews/lounge-light)** by [@bews](https://github.com/bews) -- [⏳ ***PR to port to npm***](https://github.com/bews/lounge-light/pull/1)
 - **[Mircalike](https://github.com/gummipunkt/thelounge_theme_mircalike)** by [@gummipunkt](https://github.com/gummipunkt) -- [⏳ ***PR to port to npm***](https://github.com/gummipunkt/thelounge_theme_mircalike/pull/1)
-- *Do not add themes to this list anymore.*
+- **Do not add themes to this list anymore.**
