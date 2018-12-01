@@ -9,3 +9,5 @@ In your terminal type `crontab -e` and add the following to your crontab file:
 After that, hit `CTRL+X`, `Y` and `Enter`
 
 This will run the query every day at midnight and will purge the database from messages older than 7 days.
+
+**NOTE**: Remember to edit the paths to fit your setup
