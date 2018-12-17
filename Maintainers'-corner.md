@@ -12,19 +12,18 @@ This page provides our contributors with a broad overview of how we operate, and
 
 The primary duty of a project maintainer is to review opened PRs ([process detailed below](#review-process)), and assess open issues by providing content and/or approval/refusal to an issue author, assessing duplicates or invalid issues, ...
 
-People listed below are the project maintainers of The Lounge, along with a few areas of the project that they responsible for. They should not limit their reviews to these areas only, but should be pinged whenever another reviewer acts on a ticket related to them.
+People listed below are the project maintainers of The Lounge:
 
-- **[@astorije](https://github.com/astorije)**: UX, (future) package system, overall overview of the entire project, releases
-- **[@maxpoulin64](https://github.com/maxpoulin64)** (`Max-P` on the IRC channel): Performance, bugs
-- **[@xPaw](https://github.com/xPaw)**: IRC core
-- **[@YaManicKill](https://github.com/YaManicKill)**: (future) package system, overall overview of the entire project
-
-Maintainers should also keep an eye on Shout's [commit history](https://github.com/erming/shout/commits/master) and [recently closed PRs](https://github.com/erming/shout/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc), and open PRs with cherry-picked changes when necessary.
+- **[@astorije](https://github.com/astorije)**
+- **[@xPaw](https://github.com/xPaw)**
+- **[@YaManicKill](https://github.com/YaManicKill)**
 
 Additionally, the following folks are not core maintainers, but help with other projects of the organization:
 
 - **[@MaxLeiter](https://github.com/MaxLeiter)** is in charge of maintaining the [repository for the `lounge-bot`](https://github.com/thelounge/lounge-bot) as well as the [demo](http://avatar.playat.ch:1000/).
 - **[@williamboman](https://github.com/williamboman)** (`Impaloo` on the IRC channel) oversees the [Docker container](https://github.com/thelounge/docker-lounge).
+- **[@maxpoulin64](https://github.com/maxpoulin64)** (`Max-P` on the IRC channel) oversees the [Arch Linux package](https://github.com/thelounge/thelounge-archlinux).
+- **[@richrd](https://github.com/williamboman)** maintains the [Zenburn theme](https://github.com/thelounge/thelounge-theme-zenburn).
 
 ## Review process
 
