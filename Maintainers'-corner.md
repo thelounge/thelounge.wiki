@@ -79,15 +79,25 @@ The counterpart when they leave is simply:
 
 ## Releasing The Lounge
 
+Before starting, making sure your Yarn is configured like this:
+**TODO: Move this into `.yarnrc` in the repo**
+
+```
+yarn config set version-tag-prefix "v"
+yarn config set version-git-message "v%s"
+yarn config set version-git-tag true
+yarn config set version-git-sign true
+```
+
 1. Find out what part of the version number to increment (`major`, `minor` or `patch`) by reading the [Semantic Versioning document](https://semver.org/).
 
-1. In a terminal, make sure you are on `master` and completely up-to-date with the remote server. To be safe, install dependencies (`yarn install`) and run tests/linting locally (`yarn test`).
+1. In a terminal, make sure you are on `master` and completely up-to-date with the remote server. To be safe, install dependencies (`yarn`) and run tests/linting locally (`yarn test`).
 
 1. Update the [CHANGELOG.md](https://github.com/thelounge/lounge/blob/master/CHANGELOG.md) file using the generator: `node scripts/changelog (major|minor|patch|vX.Y.Z-(pre|rc).N)`
     1. If this is a stable release, you will have to spend a lot of time curating the file before committing it.
     1. If this is a pre-release / RC, simply run the `git commit` command prompted.
 
-1. Bump the version in the `package.json` file, commit it, and create a tag for it, using: `npm version (major|minor|patch|vX.Y.Z-pre.N)`
+1. Run `yarn version` and in the prompt enter the new version. This will bump the version in `package.json` file, commit, and create a git tag for.
 
 1. Push both commits and the tag to GitHub: `git push --follow-tags`
   **Do not use `git push --tags`.**
