@@ -86,7 +86,7 @@ Before starting, making sure your Yarn is configured like this:
 yarn config set version-tag-prefix "v"
 yarn config set version-git-message "v%s"
 yarn config set version-git-tag true
-yarn config set version-git-sign true
+yarn config set version-sign-git-tag true
 ```
 
 1. Find out what part of the version number to increment (`major`, `minor` or `patch`) by reading the [Semantic Versioning document](https://semver.org/).
