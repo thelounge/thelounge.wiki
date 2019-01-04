@@ -16,7 +16,7 @@ People listed below are the project maintainers of The Lounge:
 
 - **[@astorije](https://github.com/astorije)**
 - **[@xPaw](https://github.com/xPaw)**
-- **[@YaManicKill](https://github.com/YaManicKill)**
+- **[@McInkay](https://github.com/McInkay)**
 
 Additionally, the following folks are not core maintainers, but help with other projects of the organization:
 
