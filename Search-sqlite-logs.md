@@ -1,0 +1,1 @@
+`sqlite3 user.sqlite3 -header "select * from messages where msg LIKE '%whatever%' LIMIT 100"`
