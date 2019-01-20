@@ -1,0 +1,1 @@
+# [View documentation](https://thelounge.chat/docs)
