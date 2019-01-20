@@ -1,1 +1,1 @@
-# [View documentation](https://thelounge.chat/docs)
+### [View documentation](https://thelounge.chat/docs)
