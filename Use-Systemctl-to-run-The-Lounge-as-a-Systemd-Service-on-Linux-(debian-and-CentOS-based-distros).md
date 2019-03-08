@@ -22,6 +22,7 @@ After=thelounge.service
 
 [Service]
 Type=simple
+WorkingDirectory=/home/USER
 ExecStart=/usr/bin/thelounge start
 User=USER
 Group=GROUP
@@ -43,6 +44,7 @@ After=network-online.target
 
 [Service]
 Type=simple
+WorkingDirectory=/home/USER
 ExecStart=/usr/local/bin/thelounge start
 User=USER
 Group=GROUP
