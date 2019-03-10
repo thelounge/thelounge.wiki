@@ -1,4 +1,8 @@
-# Disclaimer: The below guide is based on debian and CentOS, other distributions might work differently.
+**If you want to use a service on Debian, [install the official .deb package](https://thelounge.chat/docs/install-and-upgrade#debian-and-ubuntu-based-distributions) instead.**
+
+
+----
+
 
 ### Use Systemctl to run The Lounge as a Systemd Service on Linux
 
