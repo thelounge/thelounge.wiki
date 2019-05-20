@@ -1,1 +1,0 @@
-This page has moved to the official documentation: [Protect The Lounge with HTTPS](https://thelounge.chat/docs/guides/https)
