@@ -1,1 +1,0 @@
-This page has moved to the official documentation: [Configure a reverse proxy for The Lounge](https://thelounge.chat/docs/guides/reverse-proxies)
