@@ -1,1 +1,0 @@
-Available installation methods are now listed [in the documentation](https://thelounge.chat/docs/install-and-upgrade)
