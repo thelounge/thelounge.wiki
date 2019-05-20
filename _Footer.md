@@ -1,0 +1,1 @@
+**This wiki may be out of date, [view the official documentation on our website](https://thelounge.chat/docs)**
