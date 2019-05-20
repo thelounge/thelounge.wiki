@@ -1,1 +1,0 @@
-This page has moved to the official documentation: [Customize The Lounge on-the-fly using CSS](https://thelounge.chat/docs/guides/custom-css)
