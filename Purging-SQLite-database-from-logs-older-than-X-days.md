@@ -9,3 +9,33 @@ In your terminal type `crontab -e` and add the following to your crontab file:
 This will run the query every day at midnight and will purge the database from messages older than 7 days.
 
 **NOTE**: Remember to edit the paths to fit your setup
+
+Here a full bash script to manage image/sqlite/raw logs
+```bash
+#!/usr/bin/env bash
+#### CONFIG
+
+path=/etc/thelounge
+max_lines_logs=1000
+max_days_log_sqlite=120
+
+# uploaded images
+max_days_uploads=90
+
+#### SCRIPT
+sqlite3 $path/logs/*.sqlite3 "delete from messages where time < strftime('%s', datetime('now', '-$max_days_log_sqlite day'))*1000"
+
+find $path/uploads -type f -ctime +$max_days_uploads -delete
+
+find $path/logs/ -name "*.log" -print0 | while read -d $'\0' file
+do
+    tail -n $max_lines_logs $file > /tmp/file.tmp
+    chown thelounge:thelounge /tmp/file.tmp
+    mv /tmp/file.tmp $file
+done
+
+output=$(service thelounge status | grep -i 'running\|stopped'| awk '{print $3}')
+if [ "$output" != "(running)" ]; then
+    service thelounge start
+fi
+```
