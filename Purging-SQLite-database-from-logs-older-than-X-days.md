@@ -24,7 +24,7 @@ max_days_uploads=90
 
 #### SCRIPT
 for filename in $path/logs/*.sqlite3; do
-    sqlite3 "$filename" "delete from messages where time < strftime('%s', datetime('now', '-$max_days_log_sqlite day'))*1000"
+    sqlite3 "$filename" "delete from messages where time < strftime('%s', datetime('now', '-$max_days_log_sqlite day'))*1000; VACUUM;"
 done
 
 find $path/uploads -type f -ctime +$max_days_uploads -delete
