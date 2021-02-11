@@ -21,7 +21,7 @@ People listed below are the project maintainers of The Lounge:
 Additionally, the following folks are not core maintainers, but help with other projects of the organization:
 
 - **[@MaxLeiter](https://github.com/MaxLeiter)** is in charge of maintaining the [repository for the `lounge-bot`](https://github.com/thelounge/lounge-bot) as well as the [demo](https://demo.thelounge.chat/).
-- **[@williamboman](https://github.com/williamboman)** (`Impaloo` on the IRC channel) oversees the [Docker container](https://github.com/thelounge/docker-lounge).
+- **[@williamboman](https://github.com/williamboman)** (`williamboman` on the IRC channel) oversees the [Docker container](https://github.com/thelounge/docker-lounge).
 - **[@maxpoulin64](https://github.com/maxpoulin64)** (`Max-P` on the IRC channel) and **[@brunnre8](https://github.com/brunnre8)** (`bookworm` on the IRC channel) oversee the [Arch Linux package](https://github.com/thelounge/thelounge-archlinux).
 - **[@richrd](https://github.com/williamboman)** maintains the [Zenburn theme](https://github.com/thelounge/thelounge-theme-zenburn).
 
