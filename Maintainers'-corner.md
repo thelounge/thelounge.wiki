@@ -23,7 +23,7 @@ Additionally, the following folks are not core maintainers, but help with other 
 - **[@MaxLeiter](https://github.com/MaxLeiter)** is in charge of maintaining the [repository for the `lounge-bot`](https://github.com/thelounge/lounge-bot) as well as the [demo](https://demo.thelounge.chat/).
 - **[@williamboman](https://github.com/williamboman)** (`williamboman` on the IRC channel) oversees the [Docker container](https://github.com/thelounge/docker-lounge).
 - **[@maxpoulin64](https://github.com/maxpoulin64)** (`Max-P` on the IRC channel) and **[@brunnre8](https://github.com/brunnre8)** (`bookworm` on the IRC channel) oversee the [Arch Linux package](https://github.com/thelounge/thelounge-archlinux).
-- **[@richrd](https://github.com/williamboman)** maintains the [Zenburn theme](https://github.com/thelounge/thelounge-theme-zenburn).
+- **[@richrd](https://github.com/richrd)** maintains the [Zenburn theme](https://github.com/thelounge/thelounge-theme-zenburn).
 
 ## Review process
 
@@ -106,7 +106,7 @@ yarn config set version-sign-git-tag true
 
 1. After pushing the tag, Travis CI will build and, if successful, publish it to the [npm package](https://www.npmjs.com/package/thelounge). It will also set the correct [npm distribution tag](https://docs.npmjs.com/cli/dist-tag).
 
-1. In `#thelounge` on Freenode, update the version number in channel topic using `/cs topic #thelounge <topic>`
+1. In `#thelounge` on Libera.chat, update the version number in channel topic using `/cs topic #thelounge <topic>`
 
 1. In the [Debian/Ubuntu package repository](https://github.com/thelounge/thelounge-deb):
     1. Update [the corresponding `version` field](https://github.com/thelounge/thelounge-deb/blob/master/debian/control#L2)
