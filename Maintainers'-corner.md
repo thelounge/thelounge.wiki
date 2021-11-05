@@ -115,4 +115,6 @@ yarn config set version-sign-git-tag true
     1. [Create a tag](https://github.com/thelounge/thelounge-deb/releases/new) with a name and title matching the full version (e.g. `v1.2.3-rc.4`).
     1. Travis CI will build and, if successful, upload a `.deb` file to both releases made in both repositories.
 
+1. Update the demo by chatting `thelounge-bot, demo update` in #thelounge
+
 Don't forget to thank the PR authors in a commit comment!
