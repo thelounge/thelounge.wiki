@@ -13,17 +13,19 @@ This page provides our contributors with a broad overview of how we operate, and
 The primary duty of a project maintainer is to review opened PRs ([process detailed below](#review-process)), and assess open issues by providing content and/or approval/refusal to an issue author, assessing duplicates or invalid issues, ...
 
 People listed below are the project maintainers of The Lounge:
+- **[@MaxLeiter](https://github.com/MaxLeiter)**
 
+People listed below are past or less active maintainers:
 - **[@astorije](https://github.com/astorije)**
 - **[@xPaw](https://github.com/xPaw)**
 - **[@McInkay](https://github.com/McInkay)**
+- **[@richrd](https://github.com/richrd)**
 
 Additionally, the following folks are not core maintainers, but help with other projects of the organization:
 
-- **[@MaxLeiter](https://github.com/MaxLeiter)** is in charge of maintaining the [repository for the `lounge-bot`](https://github.com/thelounge/lounge-bot) as well as the [demo](https://demo.thelounge.chat/).
 - **[@williamboman](https://github.com/williamboman)** (`williamboman` on the IRC channel) oversees the [Docker container](https://github.com/thelounge/docker-lounge).
 - **[@maxpoulin64](https://github.com/maxpoulin64)** (`Max-P` on the IRC channel) and **[@brunnre8](https://github.com/brunnre8)** (`bookworm` on the IRC channel) oversee the [Arch Linux package](https://github.com/thelounge/thelounge-archlinux).
-- **[@richrd](https://github.com/richrd)** maintains the [Zenburn theme](https://github.com/thelounge/thelounge-theme-zenburn).
+
 
 ## Review process
 
