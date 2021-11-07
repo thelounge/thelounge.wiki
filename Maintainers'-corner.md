@@ -132,19 +132,19 @@ There's a handy script (`update-version.sh`) that does this for you.
 
 _If you're releasing a pre-release or a release candidate, make sure to remove the previous pre-release/release candidate entry in CHANGELOG.md. This helps reduce redundant entries._
 
-1. Open a PR
+2. Open a PR
 
 Commit the changes produced by `./update-version.sh` and open a PR. If the PR passes it should be fine to merge.
 Don't forget to update the CHANGELOG.md file with any relevant changes. See previous changelog entries for reference.
 
-1. Create a new tag
+3. Create a new tag
 
 Create and push a new tag in the same repo (thelounge/thelounge-docker). The tag name is of importance and needs to match the version number of the npm package (for example, `4.3.0-pre.6`). Do sign the tag (`git tag -s`).
 
 When a new tag is created, a GitHub action is triggered which does a cross-platform docker build and pushes the resulting images to Docker Hub.
 You may follow the build process by going to the [actions page](https://github.com/thelounge/thelounge-docker/actions).
 
-1. Create a new release in the GitHub repo
+4. Create a new release in the GitHub repo
 
 Create a new "GitHub release" by going to the releases page. The contents of the release should be the same as the CHANGELOG.md entry.
 
