@@ -7,6 +7,7 @@ This page provides our contributors with a broad overview of how we operate, and
 1. [IRC channel](#irc-channel)
     1. [Manage privileges](#manage-privileges)
 1. [Releasing The Lounge](#releasing-the-lounge)
+    1. [Releasing Docker images](#releasing-docker-images)
 
 ## Maintainers and responsibilities
 
@@ -118,3 +119,33 @@ yarn config set version-sign-git-tag true
 1. Update the demo by chatting `thelounge-bot, demo update` in #thelounge
 
 Don't forget to thank the PR authors in a commit comment!
+
+### Releasing Docker images
+
+After a release has been cut in the thelounge/thelounge, Docker images are ready to be built in thelounge/thelounge-docker.
+The release process is composed of both manual and automatic steps which consists of:
+
+1. Update the version numbers and changelog entry
+
+Versions are hard-coded in the thelounge/thelounge-docker repository in multiple files. The most important places are within the `Dockerfile`s.
+There's a handy script (`update-version.sh`) that does this for you.
+
+_If you're releasing a pre-release or a release candidate, make sure to remove the previous pre-release/release candidate entry in CHANGELOG.md. This helps reduce redundant entries._
+
+1. Open a PR
+
+Commit the changes produced by `./update-version.sh` and open a PR. If the PR passes it should be fine to merge.
+Don't forget to update the CHANGELOG.md file with any relevant changes. See previous changelog entries for reference.
+
+1. Create a new tag
+
+Create and push a new tag in the same repo (thelounge/thelounge-docker). The tag name is of importance and needs to match the version number of the npm package (for example, `4.3.0-pre.6`). Do sign the tag (`git tag -s`).
+
+When a new tag is created, a GitHub action is triggered which does a cross-platform docker build and pushes the resulting images to Docker Hub.
+You may follow the build process by going to the [actions page](https://github.com/thelounge/thelounge-docker/actions).
+
+1. Create a new release in the GitHub repo
+
+Create a new "GitHub release" by going to the releases page. The contents of the release should be the same as the CHANGELOG.md entry.
+
+_Make sure to check "This is a pre-release" checkbox if you're not releasing a stable version._
