@@ -1,3 +1,8 @@
+## Attention
+The Lounge owns the sqlite DBs. It assumes it is the sole program that writes to the database and may not handle it well if a different process is taking a write lock on the database. Stop The Lounge whenever you mess with the DB.  
+You have been warned.
+
+## Cronjob approach to only delete sqlite DBs
 For those that want to keep the disk usage low (like me), you'll probably want to purge the sqlite3 database often.
 
 This will help you to keep your sqlite3 database file just with messages **newer** than 7 days.
@@ -10,7 +15,11 @@ This will run the query every day at midnight and will purge the database from m
 
 **NOTE**: Remember to edit the paths to fit your setup
 
-Here a full bash script to manage image/sqlite/raw logs
+## Delete uploaded files, text and sqlite logs 
+
+Alternatively you may also want to clean up user uploaded files and raw logs in addition to the sqlite DBs.
+Here is a full bash script to manage that (run it as the same user The Lounge runs as):
+
 ```bash
 #!/usr/bin/env bash
 #### CONFIG
@@ -32,7 +41,6 @@ find $path/uploads -type f -ctime +$max_days_uploads -delete
 find $path/logs/ -name "*.log" -print0 | while read -d $'\0' file
 do
     tail -n $max_lines_logs $file > /tmp/file.tmp
-    chown thelounge:thelounge /tmp/file.tmp
     mv /tmp/file.tmp $file
 done
 
