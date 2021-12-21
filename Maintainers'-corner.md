@@ -15,6 +15,8 @@ The primary duty of a project maintainer is to review opened PRs ([process detai
 
 People listed below are the project maintainers of The Lounge:
 - **[@MaxLeiter](https://github.com/MaxLeiter)**
+- **[@itsjohncs](https://github.com/itsjohncs)**
+- **[@brunnre8](https://github.com/brunnre8)**
 
 People listed below are past or less active maintainers:
 - **[@astorije](https://github.com/astorije)**
